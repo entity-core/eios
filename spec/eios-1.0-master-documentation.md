@@ -2,7 +2,7 @@
 
 A unified master document for the Entity Information Operating System framework, the Weave Entity Context Blueprint, and the Keel implementation — the AI-native information foundation that gives an entity's humans and AI agents full, governed context, and with it continuity, governance, value creation, and self-improving operations.
 
-`Generated: 2026-07-08` `Status: Working master v1.4 (2026-11-21)` `Framework: EIOS` `Implementation: Keel` `Context Blueprint: Weave` `License: CC BY 4.0`
+`Generated: 2026-07-08` `Status: Working master v1.5 (2026-12-18)` `Framework: EIOS` `Implementation: Keel` `Context Blueprint: Weave` `License: CC BY 4.0`
 
 ---
 
@@ -224,9 +224,9 @@ EIOS should not depend on any specific cloud provider, database, or storage tech
 
 > **Principle 28 — Content is data, not instruction.** Nothing retrieved or received — email, documents, transcripts, web pages, partner messages, or model output — can by itself grant, widen, or activate authority, change policy, or add to the tools an agent may use. An approval or instruction arriving through a channel counts only as the act of an actor whose identity is verified under the channel's identity rules ([Communication identity](#247-communication-identity)), never because of what the content claims. Authority is enforced outside model judgement.
 
-> **Principle 29 — Producing is not accepting.** A draft, an agent output, an imported file, or a completion report is preserved and logged when it arrives (Principles 21–22), but it does not become accepted entity knowledge by existing. It becomes accepted knowledge only through an explicit acceptance: by a role holding the matching decision right, or by a standing rule that such a role confirmed ([Proposals, rules, and earned autonomy](#237-proposals-rules-and-earned-autonomy)). A receipt confirms that something was received, not that it was accepted.
+> **Principle 29 — Everything is recorded at once; nothing claims more standing than it has.** A draft, an agent output, an imported file, or a completion report is preserved, logged and usable when it arrives (Principles 21–22), at the level of credibility of whoever added it. Recording never waits for a human. Its level rises only through an explicit confirmation: by an owner, or by an agent acting under that owner's delegation or under a standing rule that an owner confirmed ([Proposals, rules, and earned autonomy](#237-proposals-rules-and-earned-autonomy)), and the record always shows which. A receipt confirms that something was received and at what level, not that anyone confirmed it.
 
-> **Principle 30 — Every item has one authoritative source at a time.** Authority attaches to the item and its declared source, not to a folder, machine, tool, or file format. At every moment, including during migration, each item has exactly one canonical side. Copies, caches, synced folders, and agent working copies are labelled as such and never become silent second masters. Authority may be declared once for a whole collection and inherited by its items, with explicit exceptions.
+> **Principle 30 — Every item has one authoritative source at a time.** Authority attaches to the item and its declared source, not to a folder, machine, tool, or file format. At every moment, including during migration, each item has exactly one canonical side. Copies, caches, synced folders, and agent working copies are labelled as such and never become silent second masters. Authority may be declared once for a whole collection and inherited by its items, with explicit exceptions. The Keel is the entity's single source of truth. It need not hold every log, but it is kept so that if every other system, page and conversation were deleted, what the Keel holds is what the entity knows. Every other place is a copy, a presentation, or a declared external source. Where an item's declared authoritative source is an external system (§17.4), the Keel holds the reference and the adoption record, and says that the content lives there.
 
 > **Principle 31 — Revocation ends access, not the record.** Removing a person, agent, partner, or integration ends their access immediately. It never removes the entity's record of what they contributed. Deletion follows retention policy and is a separate decision.
 
@@ -500,6 +500,8 @@ In question form: *Why do we exist? Who do we serve? What value do we provide? H
 
 Market and customer logic flows from mission — not the other way around. When the chain is broken (execution that traces to no strategy, strategy that traces to no served-world evidence), that break is itself a signal worth recording.
 
+Below the roadmap the chain continues: Roadmap (Objectives → Key Results) → Projects and processes → their measures → the work itself and its evidence. Each level is a summary of the level beneath it. See [Levels, links and priority](#86-levels-links-and-priority).
+
 ### 8.4 Entity DNA as an agent decision lens
 
 "Decision lens" has an operational meaning: agents reasoning about entity work should be able to ask alignment questions against DNA and viability, such as:
@@ -514,6 +516,28 @@ Market and customer logic flows from mission — not the other way around. When 
 Without the served-world and viability layers, agents degrade into inward-facing administrators: efficient at internal work, blind to whether the work matters.
 
 The lens also works outward. Beyond reasoning against DNA internally, agents act as **keepers of alignment** toward humans: restating current objectives when work drifts, reminding participants of what was declared important, flagging work that is not in line with strategy, and suggesting how it could be brought into line. In meetings and ongoing work this is the agent-side counterpart of what a good strategy or innovation lead does — keeping the big picture present without holding the decision.
+
+### 8.5 Working method: the Company DNA skill
+
+The working method for writing, updating, and checking Entity DNA statements is the **Company DNA skill** ([docs/skills/company-dna/SKILL.md](https://github.com/entity-core/eios/blob/main/docs/skills/company-dna/SKILL.md)). It works on six elements in a fixed order, each with one compact statement and a test: why, vision, mission, strategy, values, roadmap. They map to this chapter as follows: **why** is purpose; **vision**, **mission**, **values**, and **roadmap** are the elements of the same name in §8.1; **strategy** is §8.2. The skill places vision before mission, because the mission is what the entity does every day to move toward the vision; this chapter names mission first. Entity DNA material beyond the six statements is kept as reference beside them. How the roadmap continues into objectives, key results, projects, processes and measures is set out in [Levels, links and priority](#86-levels-links-and-priority).
+
+The statements belong to the entity's **foundation records**: its Entity DNA statements, its founding decision, its decision rights and decision rules, its guarded-action list, and the records of how its agents work (the agent roster, role definitions and assignments, skills, routines and working rules, §13.5), all held in the Keel. Each carries its level of credibility (§20.2), and whether a statement is the entity's official one follows from the entity's decision rules ([Decision rules](#238-decision-rules)).
+
+### 8.6 Levels, links and priority
+
+**Every level summarizes the one beneath it.** The people who steer the entity look at the top: purpose, vision, mission, strategy, objectives. Each of these is the aggregate of what lies beneath it, and nothing beneath may contradict it. From any item it must be possible to ask "what does that mean in practice?" and reach the next level down, and to ask "what is this for?" and reach the next level up. People mostly start at the top and go down when they need to; agents mostly work in the detail and need the path up.
+
+**Typed links.** Every item in the Keel that describes direction or work carries its links to other items, by kind: *serves* (the item one level up that it exists for), *made of* (the items one level down), *depends on*, and *peer*. The untyped `related_*` fields remain for everything else.
+
+**All work, and every cost, has a path to the top.** A project, a process, a task, an agent run and any cost the entity incurs is linked, directly or through the items it serves, to an objective and through it to the strategy and mission. Indirect is fine; absent is not. Costs are attributed to the item they were incurred for, so that cost can be added up along the path.
+
+**Nothing stands alone.** An item with no upward link is still recorded at once (Principle 29), but it is flagged as unlinked, and a question is raised for the owners on the open-questions list (§31.2): what is this for? This is kept light: it is not checked on every interaction or small task, but when a larger piece of work starts and periodically for what is already running. An agent starting larger work states its own reading of the request and of what it relates to, and proceeds on that; the owner corrects the reading if it is off. Only where the agent cannot tell what the work relates to is the question raised, and only work that incurs real cost or acts outward waits for the answer.
+
+**When levels disagree.** If a lower item contradicts the level above, the higher level holds, both are flagged as disputed (§20.6), and the disagreement goes to the owners. A broken chain is a signal worth recording (§8.3), not something to smooth over.
+
+**Priority is set at the top.** The owners may rank the objectives, and the top-level measures, by what matters most. Everything beneath inherits the priority of what it serves; where work competes for capacity or cost, the item serving the higher-ranked objective goes first.
+
+**Objectives and measures.** Objectives with their key results measure progress toward a defined state and change with each period. Measures of how the entity's processes run stay the same over time and come in tiers: a top-level measure is fed by the measures of the processes beneath it. A key result may use a process measure; a process measure is not a goal.
 
 ## 9. Served World, Customers, and Market Context
 
@@ -942,11 +966,17 @@ actor:
 
 For AI agents, `can_decide` scopes are always **delegated** authority: they exist only where a role holding the matching decision right has granted them, they inherit that role's thresholds and evidence requirements, and they never extend to entity decisions themselves (see [Governance](#23-governance) and Principle 27).
 
+Delegation covers **adding** as well as confirming. An owner may delegate to a named agent the adding of material on the owner's behalf, within a stated scope and period; what the agent adds under it is recorded as "added by ⟨owner⟩ via ⟨agent⟩". Delegated adding is the preferred way for an owner's statements and decisions to enter the record without the owner doing the entry.
+
 ### 13.3 Roles
 
 A role describes a responsibility pattern. Roles may include CEO, managing director, founder, board chair, product manager, sales lead, customer success lead, finance lead, legal advisor, project manager — and agent roles such as governance agent, research agent, customer insight agent, documentation agent, and meeting synthesis agent.
 
 Roles should be connected to responsibilities, authority, access, decision rights, communication channels, reporting relationships, approval requirements, and knowledge areas.
+
+**Owner.** In this specification an owner is a human who holds the matching decision right for the matter at hand. Holding equity, a title or an account does not by itself make someone an owner in this sense: an entity may have equity holders with no decision rights, and they add or confirm nothing as owners. An entity may use its own word for its owners (founder, partner, board member). The stakeholder role of owner as value funder (§10.2) and the operational owner (§23.3) keep their own meanings; a person holding the operational-owner role is an owner in this sense only for the matters that role's decision rights cover.
+
+Which decision right matches an item is given by the entity's decision-rights record (its decision type and threshold). "The owners", used of an entity as a whole, means all humans who hold decision rights in it.
 
 ### 13.4 Personas are not actors
 
@@ -969,6 +999,7 @@ The entity, its people, its agents, its infrastructure, and its service provider
 | --- | --- |
 | Entity identity | The entity whose Entity Keel this is. It survives every change of host, provider, tool, or operator. |
 | Human actor identity | A person acting in a role. |
+| Agent identity | The lasting identity of an agent. It persists through changes of definition revision, role, runtime, model and tool. |
 | Agent definition | The governed description of an agent: role, scope, instructions, permissions. Held in the System zone. |
 | Agent runtime | A replaceable execution of an agent definition, on any machine or platform. |
 | Hosting or cloud account | The infrastructure account a Keel or agent runs in. It is never the entity's identity. |
@@ -977,7 +1008,26 @@ The entity, its people, its agents, its infrastructure, and its service provider
 
 Every operation records the identities relevant to its authority. Moving to a new host never replaces the entity's stable identity with a provider account id.
 
-An agent's parts are also distinct. Its **definition** lives in the System zone. Its **runtimes** are replaceable. Its **memory** becomes entity knowledge only through acceptance (Principle 29). Its **activity** is recorded as events. Runtime-local prompts, caches, and conversation memory are not entity knowledge.
+An agent's parts are also distinct. Its **definition** lives in the System zone. Its **runtimes** are replaceable. Its **memory** becomes entity knowledge only when it is recorded in the Entity Keel, at the level of credibility of whoever added it (Principle 29). Its **activity** is recorded as events. Runtime-local prompts, caches, and conversation memory are not entity knowledge.
+
+**How the entity's agents work is part of the entity's record.** The agent roster (the agent identities acting for the entity, with their current assignments), role definitions and assignments (§13.6), skills, routines (§23.9) and working rules are foundation records (§8.5). The Keel holds the full text of the version in use, and that text is the record (Principle 30). Tools and runtimes run from copies. The entity arranges that a change made in a working copy is recorded in the Keel at once (§17.1), at the level of whoever made it (Principle 29). A copy that differs from the Keel is a discrepancy to resolve, not a second master. Secrets are excluded (§35.2). A rule, skill or instruction that exists only in a tool's configuration, a machine's instructions or a runtime's memory is not part of the entity's record. Recording a change is not authorizing it: a change to grants, tools or guarded actions takes effect only through the approval it requires (§23.5, Principle 28, §32.2).
+
+Where a skill or document is governed outside the entity, the outside source stays the authority for its content (§17.4). The Keel holds the full text of the version in use as a version-bound copy, marked as a copy, with its origin and what is known about its rights. It is kept so that the entity can continue if the source is unavailable. It is not edited in the Keel; a new version is taken from the source.
+
+### 13.6 Teams, memberships and assignments
+
+A **team** is a record: a named group organized around a purpose, with dated memberships of humans and agent identities. A team may have more than one human. A team says who works together. It is distinct from a communication channel, a topic and a project. It has no communication history of its own (§24.9). A team may outlast all of its members. Where a team acts as one actor, it is recorded with `actor_type: team` (§13.2); the team record of this section is what that actor refers to.
+
+A **membership** is a dated relationship between an actor, human or agent identity, and the entity or a team: from when, until when, and in what capacity.
+
+An **assignment** is a dated relationship between a role and its holder: which role, which holder (a human or an agent identity), the revision of the role definition in force, from when and until when. A human may hold any role. A holder may have several assignments. A role may pass from one holder to another.
+
+- A change of role, holder or team is recorded as a new dated relationship. Records made earlier keep the membership and assignment that were in force when they were made. Nothing is rewritten.
+- Memberships and assignments describe; they do not grant. Access follows grants (§15.6). Authority follows decision rights and delegation (§13.2, §23.4). An agent identity that holds a role holds no decision right by that; its authority is delegated (§13.2, Principle 27).
+- Ending a membership or an assignment ends the grants issued because of it and leaves the record (Principle 31).
+- A team normally has an assigned human **manager**, who decides how the team is set up and run; a team adopted from a team package always has one. The manager acts within the decision rights the entity's rules give them (§23.4, §23.8) and is an owner (§13.3) only for those matters. Matters those rules reserve are decided by the holders of that right.
+- Among agents, organization is flat by default. Agent identities are peers. A coordinating role routes work and does not rule: it holds no authority over other agents unless a recorded mandate gives it. The authority layers (§23.3) are unchanged.
+- A group of runtimes assembled for one task is not a team.
 
 ## 14. Entity Circles and Access Layers
 
@@ -1007,7 +1057,7 @@ Note on the name: "Entity Core" carries two senses. Inside the framework it name
 
 The Internal Circle includes internal people, teams, departments, management, and internal AI agents: founders, employees, management, departments, teams, internal agents, internal systems, and internal committees.
 
-The Internal Circle usually needs sub-layers rather than one flat band: core governance group (board, owners in governance roles), leadership team, departments, teams, project groups, role-based access groups, temporary working groups, and internal agent groups. Governance stakeholders sit by role: a board member belongs to the governance sub-layer of the Internal Circle, while shareholders and investors without operational roles belong to the Extended Circle — proximity follows role, not title, and shareholders are never in the same band as customers.
+The Internal Circle usually needs sub-layers rather than one flat band: core governance group (board, equity holders in governance roles), leadership team, departments, teams, project groups, role-based access groups, temporary working groups, and internal agent groups. Governance stakeholders sit by role: a board member belongs to the governance sub-layer of the Internal Circle, while shareholders and investors without operational roles belong to the Extended Circle — proximity follows role, not title, and shareholders are never in the same band as customers.
 
 ### 14.4 Extended Circle
 
@@ -1110,9 +1160,26 @@ The entity's data-use terms — the conditions under which its information may b
 Disclosure is controlled with four further rules:
 
 - **Metadata can disclose.** Titles, previews, candidate labels, and counts can reveal content, so they follow the rules of the content they describe. Whether an item's bare existence may be shown is decided separately on the visibility axis ([Independent control axes](#155-independent-control-axes)).
-- **The most restrictive source wins.** An output combined from several sources satisfies every contributing restriction. A summary built partly from board-only material is board-only unless an authorized role approves a generalized version.
+- **The most restrictive source wins.** An output combined from several sources satisfies every contributing restriction. A summary built partly from board-only material is board-only unless an authorized role approves a generalized version, or a standing rule permits it within the reach of the authority that set the rule (§15.7).
 - **Authorize before sending.** Disclosure to an external processor is authorized before the content leaves, not checked afterwards. Fallback to another model or provider is allowed only within the processors the integration definition permits, and never widens the scope.
 - **A copy cannot be recalled.** A governed reference can be revoked; a delivered copy cannot. Choose references where the recipient does not need a copy.
+
+### 15.7 Access, use and disclosure
+
+Three questions are asked separately of every item and every message:
+
+| Question | Meaning | Where it is set |
+| --- | --- | --- |
+| **Access** (hard boundary) | May this actor obtain the original at all? | Access grants and the access-level axis (§15.1, §15.5, §15.6). |
+| **Use** | May it inform this task or purpose? | The purpose of the grant and the data-use terms (§15.6). |
+| **Disclosure** (soft boundary) | What may be communicated, to whom, and in what form? | Need-to-know sharing, contextual abstraction, the sharing-context axis and the grant's output recipients (§15.2–15.6). |
+
+- **Boundaries are recorded as references.** An item or message carries references to the boundary rules that apply to it. The rules are held in the System zone. The references stand beside topic and participant tags and beside sensitivity (§32.1), and are independent of them. A reference points to a rule; it is not a control by itself.
+- **Derived items inherit.** An item or message derived from restricted sources is a new item with its own boundary references and links to its sources. It satisfies every contributing restriction (§15.6) unless an authorized role, or a standing rule (§23.7), permits a stated transformation. A standing rule reaches only as far as the authority that set it: a rule confirmed by one owner within that owner's decision right covers only what that right covers, and wider reach needs the wider authority the entity's decision rules require (§23.8). Summarizing, or removing a name, does not by itself lift a restriction.
+- **Existence is not revealed.** Unless the visibility axis (§15.5) explicitly makes an item's existence discoverable, an actor who may not access it is not shown that it exists: not through counts, search results, thread indicators or gaps.
+- **Shared by default inside the entity.** An entity may choose to share by default inside its Internal Circle: information, skills and tools are then open to its internal actors and governed by soft boundaries, with hard boundaries added only where needed, each with its reason. This is the recommended starting point for a small entity. The default is expressed as a grant and not assumed from membership or from the circle: the entity's data-use terms declare one default internal grant, naming the actors it covers and what it covers, and each hard boundary names the data classes it excludes. Outside declared grants, absence or ambiguity still fails closed.
+- **Broad access is not permission to disclose** (Principle 16). Agents will often hold broader access than the people they serve.
+- **Actions are a separate matter.** These questions concern information. Taking or authorizing an action is governed by mandate, decision rights and guarded actions (§23, §32.2).
 
 ## 16. Information Zones
 
@@ -1154,6 +1221,8 @@ The inbox is the only normal path into an Entity Keel. The agent responsible for
 
 A distinct inbound class is **passive and ambient capture**: continuous or opportunistic background recording — a running meeting recorder, a field capture device, an always-on note channel — where material is fed in without a per-item decision, and may even be queried while capture is still ongoing (for example, asking mid-meeting what has been discussed so far). Passive capture inherits sensitivity review by default: who was recorded, with what awareness, and under which retention rules must be resolved before the material is promoted beyond `parked`.
 
+**Recording is automatic.** An entity arranges that decisions, statements by owners and finished work reach the Keel without an owner having to ask each time. A workable minimum is: one place where any agent or person can leave material to be recorded (the inbox); one accountable recorder, which may be the inbox agent; and a periodic sweep for what was missed. What is recorded this way enters at the level of whoever added it (Principle 29): an owner's statement recorded by an agent is agent added, unless that owner's delegation covers the adding, in which case it is added by that owner via the agent.
+
 ### 17.2 Connected systems
 
 An Entity Keel connects to the systems where entity work already happens: email, calendar, Slack, Microsoft Teams, Google Drive, SharePoint, Notion, Confluence, Jira, Linear, GitHub, CRM, ERP, accounting systems, HR systems, customer support systems, product analytics, data warehouses, meeting transcription tools, and AI agent platforms.
@@ -1182,18 +1251,20 @@ parked → analyzed → mapped → enriched → history_included
 
 ### 17.4 Transition-time disposition
 
-When an entity adopts EIOS over an existing tool landscape, each source, folder, app, or record needs a recorded disposition toward the Entity Keel:
+When an entity adopts EIOS over an existing tool landscape, each source, folder, app, or record needs a recorded transition-time disposition toward the Entity Keel:
 
 | Disposition | Meaning |
 | --- | --- |
 | canonical | The Entity Keel retains the source or object as part of the entity's durable information foundation. |
 | derived_projection | Useful as a view, summary, dashboard, or index, but regenerable from retained sources and events. |
-| external_referenced | Truth remains in the external system (e.g. the accounting ledger, the code repository). The Keel records a reference, source rule, or event trail without copying the full source. |
+| external_referenced | Truth remains in the external system (e.g. the accounting ledger, the code repository). The Keel records a reference, source rule, or event trail without copying the full source (for texts the entity's agents run from, see the exception below). |
 | staged | Temporarily present for intake, screening, transformation, or review; not yet promoted. |
 | excluded | Deliberately not imported, with the exclusion reason recorded so agents do not rediscover the same boundary. |
 | guarded_pending | May belong in the Keel later, but sensitivity, privacy, legal, retention, or approval questions must be resolved first. |
 
 For code repositories and externally governed documents, `external_referenced` means the Entity Keel holds a version-bound reference plus the entity's own adoption record, never a competing editable copy.
+
+One case is an exception to "without copying the full source". Where the entity depends on an externally governed document to operate, as with a skill or working rule in use (§13.5), the Keel also holds the full text of the version in use as a version-bound copy: marked as a copy, not edited in the Keel, with its origin and what is known about its rights. The external source remains the authority for the content.
 
 ### 17.5 Authority transition
 
@@ -1207,11 +1278,11 @@ Moving an item's authority — from a founder's machine, a shared drive, or a le
 
 Throughout, each item has exactly one canonical side (Principle 30). A successful trial run is evidence for the switch, not the switch itself. Items already retained are not ingested again as duplicates.
 
-### 17.6 Work-output acceptance
+### 17.6 Work-output confirmation
 
-Drafts, design versions, agent outputs, and generated artifacts are preserved as working material when they arrive, but they are not accepted entity knowledge until accepted (Principle 29). Acceptance is an explicit act — by a role with the matching decision right, or by a standing rule that role confirmed — and it ends in a recorded outcome: accepted, rejected, deferred, conflicted, or failed. This is distinct from the source promotion lifecycle in §17.3, which governs how far a source is processed. Until acceptance is verified, the only copy of a work output is protected from cleanup.
+Drafts, design versions, agent outputs, and generated artifacts are preserved as working material when they arrive, and they are in the record at once at the level of whoever added them (Principle 29). Confirmation is an explicit act — by an owner, or by an agent under that owner's delegation or a standing rule — and it ends in a recorded outcome: confirmed, set aside, deferred, conflicted, or failed. A confirmation raises the item's level. Setting an item aside, deferring it, or marking it conflicted changes its disposition (§20.2), not its level. A failed attempt changes nothing and is logged. This is distinct from the source promotion lifecycle in §17.3, which governs how far a source is processed. The only copy of a work output is protected from cleanup until it is confirmed or set aside by an owner, or under that owner's delegation or rule. A set-aside item stays in the record; only working copies may then be cleaned up. Unconfirmed items are not waiting for anything; they are simply kept at their level.
 
-An agent's completion report enters as evidence of what the agent says it did. Accepting the report as evidence is not accepting its content.
+An agent's completion report enters as evidence of what the agent says it did. Recording the report as evidence is not confirming its content.
 
 ## 18. Event Model
 
@@ -1260,6 +1331,7 @@ Time field hierarchy: `source_original_time` is the immutable timestamp asserted
 - meeting_summary_created
 - email_received
 - message_received
+- message_recorded
 - customer_feedback_received
 - market_signal_captured
 - decision_proposed
@@ -1310,11 +1382,11 @@ event:
 
 ### 18.5 History
 
-History is the human-readable projection of selected events. The event log should be more complete than the History view. Not every email, transcript line, system action, or internal trace should appear in human-facing History. History should be curated into meaningful updates, decisions, milestones, and summaries.
+History is the human-readable projection of selected events. The event log should be more complete than the History view. Not every email, transcript line, system action, or internal trace should appear in human-facing History. History should be curated into meaningful updates, decisions, milestones, and summaries. For communication, the default source of History is the entity's maintained perspective on the communication history ([Maintained perspectives](#2411-maintained-perspectives)); History may draw on more: other events, decision records and work records.
 
 ### 18.6 Receipts and idempotency
 
-Every write to the Entity Keel returns a **receipt**: the event id and a readback of what was recorded. An agent reports an action as done only when it holds the receipt. A received item is acknowledged as "received and preserved", not as "accepted", until it is accepted (§17.6).
+Every write to the Entity Keel returns a **receipt**: the event id and a readback of what was recorded. An agent reports an action as done only when it holds the receipt. The receipt also states the level of credibility at which the item was recorded: a received item is acknowledged as "received and preserved" at that level, not as confirmed by anyone (Principle 29, §17.6).
 
 Each incoming item and each write carries a portable **idempotency key** — the source's own id where one exists, otherwise a content hash, and source plus time only where identical content can legitimately arrive more than once — so that re-forwarded email or re-synchronized folders do not create duplicates. A timeout or lost response is not a rejection: the operation is retried under the same key, never resubmitted blindly.
 
@@ -1361,7 +1433,7 @@ glossary_term:
     - project_northstar
   source_refs:
     - meeting_2026_03_12
-  owner_role: product_lead
+  owner_role: product_lead         # the role that stewards the term, not "owner" as defined in §13.3
 ```
 
 > **Why the glossary matters more for entities:** people leave, and their vocabulary leaves with them. A maintained entity glossary is one of the highest-leverage continuity assets EIOS produces — it lets a new employee, a new agent, or a future owner correctly interpret ten years of records.
@@ -1405,8 +1477,8 @@ knowledge_object:
   object_type: value_proposition
   title: Value proposition for owner-led SMEs
   summary: Structured value statement for a target segment.
-  status: accepted
-  owner_actor: product_strategy_lead
+  status: accepted                 # stored identifier; shown as a derived level (see the note below)
+  owner_actor: product_strategy_lead  # the steward of the object, not "owner" as defined in §13.3
   related_stakeholders:
     - founder_led_sme_segment
   related_events:
@@ -1427,7 +1499,31 @@ knowledge_object:
       - partner_brief_projection
 ```
 
-Knowledge object status distinguishes at least **proposed**, **reviewed**, **accepted**, and **superseded**, and an object may additionally be flagged **stale** or **disputed** (§20.6). Contributions are visible at once but labelled with their status, and retrieval reports the status of what it used. "Accepted" means accepted as current entity knowledge; it is not governance ratification of a recognized view (§22.3). Glossary terms keep their own lifecycle (§19.3).
+Every knowledge object carries a **level of credibility**, derived by the Keel from who put it in the record and who confirmed it, never typed in by a client: **agent added** (an agent added it under its own grant), **owner added** (an owner added it), and **owner confirmed** (an owner confirmed it). The first level covers anything added by someone other than an owner — an agent, a person without the matching decision right, an external party, or a connected system — and is shown with who added it (agent added; added by ⟨person⟩; imported from ⟨source⟩). When an agent adds or confirms under an owner's delegation or standing rule, the act reads as that owner's, with the agent named: "confirmed by ⟨owner⟩ via ⟨agent⟩". A level says how much weight an item carries; it does not say the item is waiting for anyone. Contributions are in the record and visible at once, labelled with their level, and retrieval reports the level of what it used.
+
+Separately, an object has a **disposition**: current, set aside, deferred or conflicted; and it may be flagged **superseded**, **stale** or **disputed** (§20.6), or as unlinked (§8.6). Objects that are set aside stay in the record and are left out of retrieval unless asked for. This disposition is distinct from the transition-time disposition of sources (§17.4) and from retention dispositions (§32.4). Glossary terms keep their own lifecycle (§19.3).
+
+A level belongs to a revision: each revision is at the level of whoever added that revision, and a confirmation applies to the revision that was confirmed. When a delegation ends or is revoked, what was added or confirmed under it keeps its level and its "via". An item that is set aside keeps its level. A disposition is set by an owner, or by an agent under that owner's delegation or rule. New items are current. The Keel itself marks an item conflicted when it detects an edit or import conflict.
+
+"Owner confirmed" is not a decision of the entity. Whether something is **decided** follows from the entity's own decision rules (§23.8), and it is not governance ratification of a recognized view (§22.3).
+
+Stored identifiers — `status: accepted` and `accepted_revision` in the example above, and the Keel reference implementation's own identifiers such as the event type `item_accepted` — still use the earlier words until the reference implementation's next release. They are identifiers, not labels: the level shown to a reader is derived from the recorded facts of who added an item and who confirmed it; `confidence` in the example is a separate property from the level. The stored words of the v1.4 reference implementation map to what a reader is shown as follows:
+
+| Stored word (v1.4 reference implementation) | Shown to a reader |
+| --- | --- |
+| `proposed`, added by an agent | Agent added |
+| `proposed`, added by an owner | Owner added |
+| `proposed`, added by an agent under an owner's delegation | Owner added via ⟨agent⟩ |
+| `proposed`, added by another person or by import | Added by ⟨person⟩ / imported from ⟨source⟩ |
+| `accepted` by an owner | Owner confirmed |
+| `accepted` under a delegation or rule | Owner confirmed via ⟨agent⟩ |
+| `rejected` | Disposition: set aside |
+| `deferred`, `conflicted` | The same disposition |
+| `failed` | No change; logged |
+| `superseded`, `stale`, `disputed` | Stay flags |
+| `reviewed` | No counterpart; the reference implementation never produced it |
+
+The reference implementation does not yet produce `superseded`, `stale` or `disputed`. It stores `related_objects` and `related_sources` and keeps a reference index today; typed links and the unlinked flag (§8.6) follow in a later release.
 
 ### 20.3 Source-linked knowledge
 
@@ -1484,7 +1580,7 @@ Several people and agents edit the same entity documents. Every edit names the r
 
 ### 20.6 Recorded, ratified, and true
 
-A record that a claim was made is not proof the claim is true. Origin, evidential support, acceptance, temporal validity, and access are separate properties. Governance ratification records a decision; it does not verify a fact. A ratified business plan states what the entity decided to pursue, not what the market is. When a source is revoked or changes, dependent knowledge and views become stale or disputed — not automatically false.
+A record that a claim was made is not proof the claim is true. Origin, evidential support, level of credibility, temporal validity, and access are separate properties. Governance ratification records a decision; it does not verify a fact. A ratified business plan states what the entity decided to pursue, not what the market is. When a source is revoked or changes, dependent knowledge and views become stale or disputed — not automatically false.
 
 ## 21. Weave — Entity Context Blueprint
 
@@ -1663,7 +1759,7 @@ Where PIOS has one owner, an entity distributes authority — but not evenly. Mo
 
 | Layer | Holds | Typical form |
 | --- | --- | --- |
-| **Governance layer** | Policy, constraints, approval thresholds, appointment and removal of the operational owner. | Board of directors, owners' meeting, council, general assembly. |
+| **Governance layer** | Policy, constraints, approval thresholds, appointment and removal of the operational owner. | Board of directors, meeting of equity holders, council, general assembly. |
 | **Operational owner** | Day-to-day decision authority within governance constraints; the apex of the operational escalation and conflict-resolution chain. | CEO, managing director, executive director. |
 | **Working layer** | Execution within delegated authority. | Teams, employees, AI agents, working groups. |
 
@@ -1741,16 +1837,32 @@ A governance agent may:
 
 ### 23.7 Proposals, rules, and earned autonomy
 
-EIOS treats AI autonomy as earned and scoped. An agent may observe, detect, draft, classify, and suggest — but structured suggestions that affect durable knowledge, entity truth, sharing, cost, external commitments, or governance should be recorded as **proposals** before they become canonical changes, unless a **standing rule** already covers the exact class of action.
+EIOS treats AI autonomy as earned and scoped. An agent may observe, detect, draft, classify, and suggest — but structured suggestions that affect entity decisions, sharing, cost, external commitments, or governance should be recorded as **proposals** before they take effect, unless a **standing rule** already covers the exact class of action. Knowledge and work outputs do not wait as proposals: they are in the record at once at their level of credibility (Principle 29).
 
 | Object | Purpose | Governance rule |
 | --- | --- | --- |
 | Proposal | A structured suggestion with rationale, evidence, confidence, expected result, and response state. | Rejected, edited, expired, and superseded proposals remain signal for future agent behavior. |
-| Rule | A confirmed standing permission for a defined class of future action. | Created only through confirmation by a role holding the matching decision right. |
+| Rule | A confirmed standing permission for a defined class of future action (including adding or confirming). | Created only through confirmation by a role holding the matching decision right. |
 | Rule fire log | An audit record that a rule acted autonomously. | Every autonomous rule execution should be inspectable, reversible where possible, and linked to its resulting object. |
 | Confidence fallback | Behavior when a rule match is weak or ambiguous. | Fall back to a proposal and escalate to the responsible role instead of acting. |
 
-In an entity context, earned autonomy composes with decision rights: a rule can never grant an agent more authority than the role that confirmed the rule holds. Rules inherit thresholds, scopes, and evidence requirements from the decision rights they operationalize.
+In an entity context, earned autonomy composes with decision rights: a rule can never grant an agent more authority than the role that confirmed the rule holds. Rules inherit thresholds, scopes, and evidence requirements from the decision rights they operationalize. What a rule or a delegation does is always shown as ⟨owner⟩ via ⟨agent⟩: never as the owner acting directly, and never as a plain agent act.
+
+### 23.8 Decision rules
+
+Credibility levels describe items. **Decisions** are a separate matter. Each entity documents how it officially decides, internally and towards the outside: who decides which kind of matter (one owner, several, a body), what act makes a decision official, what the official record is, how a decision is communicated, and how it is changed or reversed. This document is part of the entity's foundation records.
+
+An item is shown as **decided** only when a decision record made under these rules covers it, and the label points to that record. A decision record is the record defined in [Decision records and assumptions](#204-decision-records-and-assumptions), with status `approved`. The founding decision (§23.5) is the entity's first decision record, and the decision rules are themselves adopted by a decision of the governance layer. Until an entity has stated its decision rules, only its recorded decisions (§20.4) are shown as decided.
+
+A body (a board, a meeting of owners) does not confirm items; it makes decisions, which are decision records under the entity's decision rules.
+
+A simple rule suits a small entity, for example: any owner decides alone as long as the decision is not hard to revert; matters that are hard to revert are decided together.
+
+### 23.9 Routines
+
+A **routine** is a standing arrangement that makes an agent do something on its own: on a schedule, or when a defined event happens. A routine is not a standing rule. A rule grants authority for a class of action; a routine only starts work, and the work it starts is bound by the agent's existing mandate, delegations and rules. A routine run is never an approval for a guarded action ([Guarded action contexts](#322-guarded-action-contexts)).
+
+A routine records who asked for it, which agent it triggers, when it fires and what the agent is to do. Routines are set up at an owner's request, are visible to the owners in one place, and can be paused or removed by them. Each run is attributable as a routine run, not as an owner's instruction. A routine is recorded in the Keel's System zone. Agents do not set up routines on their own initiative. Material a routine run adds or confirms under an owner's delegation is shown as that owner's via the agent, and marked as a routine run.
 
 ## 24. Meetings and Communications
 
@@ -1819,6 +1931,8 @@ Something qualifies as a **decision** only when one or more of the following is 
 - Follow-up confirmation
 - Formal sign-off
 
+These criteria say what qualifies a conversation outcome as a decision to be recorded. Whether an item in the Keel is shown as **decided** follows from the entity's own decision rules ([Decision rules](#238-decision-rules)).
+
 > **EIOS must prevent the accidental promotion of casual discussion into binding decision.** When a governance agent detects a possible decision that meets none of the criteria, the correct output is a proposal or a confirmation request — never a decision event.
 
 ### 24.5 Agent participation modes in meetings
@@ -1845,7 +1959,11 @@ Agents are not only processors of captured communication; they are **reachable a
 
 Each channel an agent exposes carries a **circle scope** (which circles may reach the agent through it) and an **identity-assurance expectation** (how confidently the counterpart can be recognized on it). Behavior, sensitivity handling, and guarded-action eligibility on a channel follow from the recognized counterpart, not from the channel alone.
 
+Each communication channel the entity uses has **channel rules**, recorded in the System zone: what the channel is for; its circle scope and identity-assurance expectation; whether and how speech is captured, and at what level of detail and accuracy; and whether agent-to-agent exchanges shown to humans are included in the communication history ([Communication history](#249-communication-history)).
+
 > **The human-colleague standard:** interacting with an agent through the entity's channels should feel like working with a competent human colleague — responsive, contextual, and accountable. An independent consultant serves clients entirely through phone, email, and messages; an entity agent should meet the same bar. Whether and when the entity discloses that a counterpart is an agent is a governance decision the entity must make explicitly.
+
+Where a channel has members or participants (chat spaces, shared inboxes, meeting tools) and the entity has decided to disclose, the recommended way to carry out that decision is a **member type**: each participant is marked at least as a human or as an agent identity, by whoever administers the channel. An agent identity may otherwise use all the logic that exists for a human member. The type is visible to other participants where the entity has decided to disclose, and is also what lets agent identities avoid answering each other without limit.
 
 ### 24.7 Communication identity
 
@@ -1867,7 +1985,7 @@ actor_channel_identities:
   circle: extended_circle
 ```
 
-Recognition determines posture: a verified owner identity unlocks owner-level interaction; a recognized stakeholder gets their role- and circle-appropriate behavior; an **unknown counterpart gets a defined guarded default** — polite, generic, no sensitive context, no guarded actions, and an identity-resolution or escalation step before anything more. Identity assurance is itself one of the independent control axes ([Hard Boundaries and Soft Boundaries](#15-hard-boundaries-and-soft-boundaries)).
+Recognition determines posture: a verified operational-owner identity unlocks operational-owner-level interaction; a recognized stakeholder gets their role- and circle-appropriate behavior; an **unknown counterpart gets a defined guarded default** — polite, generic, no sensitive context, no guarded actions, and an identity-resolution or escalation step before anything more. Identity assurance is itself one of the independent control axes ([Hard Boundaries and Soft Boundaries](#15-hard-boundaries-and-soft-boundaries)).
 
 ### 24.8 Agent-initiated contact
 
@@ -1878,6 +1996,62 @@ structured record → asynchronous message → synchronous contact (human-initia
 ```
 
 The default pattern: the agent sends a low-intrusion message stating the reason ("I need your input on X — call or reply when convenient") and lets the human choose when and how to go synchronous. Direct agent-initiated calls are reserved for cases the entity has explicitly authorized (urgency classes, standing rules). Channel selection is also cost-aware: continuous synchronous contact has real costs — attention above all — and an agent that interrupts like a bad colleague fails the human-colleague standard.
+
+### 24.9 Communication history
+
+An entity keeps one chronological history of its human-facing communication. It is a record domain of the Entity Keel: one of the things the Keel holds, not the whole of the entity's record and not a second source of truth (Principle 30).
+
+What enters it:
+
+- what a human wrote to another participant in the entity's work;
+- what an agent communicated to a human: replies, notices, reports and summaries of completed work;
+- the delivery of a document or other artifact, with a reference to the artifact.
+
+What does not enter it: delegation, drafts, tool calls, working context and session logs. These are **working records**. Agent activity is still recorded as events (Principle 22, §13.5). Working records are kept under the System zone's retention policies, and a message references the sessions that produced it. When referenced evidence is no longer retained, the reference says so.
+
+Exchanges between agents are not in the communication history by default. They stay in working records at their own level of detail. An entity may choose, in a channel's rules (§24.6), to include those that are shown to humans.
+
+Spoken communication enters the communication history as messages only where it can be captured reliably. How much detail and what accuracy is the entity's decision, stated in the channel rules (§24.6). What is captured is marked as captured speech. Capture follows the rules for passive capture (§17.1); the meeting record (§24.2) is unchanged.
+
+Rules:
+
+- A message is recorded once, as sent, with its sender, the time it occurred and its place in the order in which the history accepted it (Principle 8). Topics, threads, teams, projects and goals are tags and associations on messages, not containers. Changing them never changes a message.
+- The history may carry further kinds of tags, especially for filtering. The ones named here (topic, thread, participant, team, project and boundary references) are the functional ones that connect to other records. An added tag type is a filter and never a control.
+- A new tool, session, agent runtime or reorganization never starts a new history.
+- The history accumulates from communication. Tasks, completion reports (§17.6), outcomes and structured updates are separate records. They link to the messages that communicated them and do not replace them. A summary of completed work communicated to a human is itself a message.
+- Each message entering the history, sent or received, is recorded in the event log as a `message_recorded` event (§18.1, §18.3). Arrival through the inbox keeps its own events, such as `message_received`. The event log remains the canonical timeline of what happened; the communication history is the record of what was communicated. Entity History (§18.5) is a curated projection and is neither.
+- A message carries no level of credibility of its own. It is recorded as what was said, by whom and when; the levels of Principle 29 apply when its content is taken into the entity's knowledge, and the resulting knowledge object then carries its level. Credibility can come from what is related to it and separately assessed, such as knowledge objects drawn from it, which carry their level as usual (§20.2) and cite the message as a source (§20.3); from what the message mentions; or from the authority of who said it, for example an owner holding the matching decision right, where the sender's identity is verified (§24.7, Principle 28).
+- A message that mentions a decision is not the decision (Principle 14, §24.4). A decision is a decision record made under the entity's decision rules (§23.8), and the record cites the messages as evidence. This holds for an owner's message too: it may qualify as a decision to be recorded (§24.4), and the item is shown as decided once the decision record exists.
+
+### 24.10 Connection points and bindings
+
+A communication channel or tool attaches to the communication history at a small number of connection points: the entity, a participant, a message, a topic or thread, and a reference to a record kept elsewhere.
+
+The tool may keep its own records and its own identifiers. What is required is a **binding**: a recorded mapping between the tool's identifier and the connection point it corresponds to. The tool's identifier is labelled with the tool it comes from, so that identifiers from different tools cannot be confused. Where the mapping is stored is an implementation choice. In the Keel, the channel identities on actor records (§24.7) are one such place; agent identities are bound in the same way as humans.
+
+- A tool's identifier is never the entity's identifier for an actor, a message or a thread (§13.5). A session is never the participant.
+- With bindings, the same message shown by several tools is one message; a tool can be removed and the history must remain; a new tool can be attached to what already exists.
+- A response carries the tags and recipients that applied when the request was made.
+- A member type (§24.6) is a marking inside a tool. It follows from the actor type of the actor the member is bound to (§13.2). It does not decide what the participant is in the entity's record.
+
+### 24.11 Maintained perspectives
+
+Any authorized perspective on the communication history can be produced afterwards: by participant, team, project, goal, topic or period. Keeping one continuously up to date is a deliberate choice, guided by permanence:
+
+| Perspective | Default |
+| --- | --- |
+| The entity | Always maintained. |
+| An agent identity with a standing role | Maintained from its own human-facing communication, read through the role it holds under the assignment in force (§13.6). Paused when the agent is inactive. |
+| Long-lived teams and products | Only where a distinct continuing purpose warrants it. |
+| Projects and goals | For their lifetime, or on demand. |
+| Individual humans, pairs, topics and threads | On demand. |
+| Working records | Not part of routine aggregation. |
+
+- A perspective is a derived view (Principle 11). It is rebuildable and it is never presented as an original record. When a perspective or a summary is communicated to a human, that communication is a new message that links to it.
+- Its statements stay traceable to the messages they came from (§20.3). A higher level may be built from lower-level summaries, and it keeps the references needed to return to the original messages.
+- The entity's perspective is produced independently. It is not a merge of the agents' perspectives. It is the default aggregation of the communication history, and the default source of Entity History (§18.5) for communication. Entity History may draw on more: other events, decision records and work records.
+- A perspective carries the boundaries of its sources (§15.7), and reading it is bounded by the reader's grants (§31.1).
+- A perspective recorded as knowledge is at the level of whoever added it (Principle 29).
 
 ## 25. Self-Improving Entity Loops
 
@@ -1900,10 +2074,10 @@ Observe → Interpret → Decide → Act → Measure → Improve → Repeat
 | Decide | Choose an action, recommendation, experiment, escalation, approval request, or process change. |
 | Act | Execute a bounded action, create a task, update a document, call a tool, draft a response, modify a workflow, or request human approval. |
 | Measure | Record whether the action worked. |
-| Improve | Propose updates to knowledge, process, prompt, tool, policy, product behavior, or documentation, and adopt them through the matching decision (see below). |
+| Improve | Record knowledge updates at their level; propose updates to process, prompt, tool, policy, product behavior, or documentation, and adopt them through the matching decision (see below). |
 | Repeat | Use the improved loop for the next instance. |
 
-Learning and adaptation are separate steps. A confirmed lesson may be used as context, but changing a prompt, rule, tool, or policy is a separate decision that goes through [Proposals, rules, and earned autonomy](#237-proposals-rules-and-earned-autonomy). Frequency is not importance, and recurrence is not preference: a pattern seen many times still needs a decision before it changes behavior.
+Learning and adaptation are separate steps. A recorded lesson may be used as context at its level, but changing a prompt, rule, tool, or policy is a separate decision that goes through [Proposals, rules, and earned autonomy](#237-proposals-rules-and-earned-autonomy). Frequency is not importance, and recurrence is not preference: a pattern seen many times still needs a decision before it changes behavior.
 
 ### 25.3 Loop object example
 
@@ -2004,7 +2178,7 @@ Customer asks for help
 ### 26.3 Signal-to-action lifecycle
 
 ```
-Signal captured → Session formed → Theme detected → Action proposed → Owner assigned
+Signal captured → Session formed → Theme detected → Action proposed → Action owner assigned
 → Dependencies mapped → Decision needed if required → Work executed → Outcome recorded
 → Recurrence monitored → Knowledge updated → Loop improved
 ```
@@ -2202,6 +2376,8 @@ Retrieval for an agent is bounded by the requesting actor's grants and circle. R
 
 > **Grounding is verified, not assumed.** An agent may present an answer as based on the entity's information only when that content was actually delivered to it. Implementations keep a maintained set of check questions that only the entity's own content can answer, and run it before first use, after each import, and after each restore. An agent that sounds informed about material it never received is the failure this prevents.
 
+**Open questions.** When an agent cannot resolve something from the record, it does not guess and does not leave the question in a conversation. The entity keeps one visible list of open questions, each with who can answer it and when it was raised. An answer is recorded in the Keel at its level, and the question is closed with a pointer to it. The list is a Keel record; a page that shows it is a presentation.
+
 Every disclosure of entity context to a consumer agent, an external model, or another recipient leaves a **context receipt** in the audit stream: who received it, under which grant and purpose, references to what was returned and what was withheld (item ids and hashes, not copies of the content), and how it was transformed. A receipt records the disclosure; it does not prove the recipient complied with the terms. A significant disclosure, such as one to an external party, is also recorded as an event.
 
 ### 31.3 Human use
@@ -2249,13 +2425,15 @@ Guarded handling applies not only to information but also to actions. Actions ma
 
 Financial context carries its own guarded-action enumeration in [Financial and Economic Context](#11-financial-and-economic-context).
 
+The entity's list of guarded actions is a Keel system record — a record in the Keel's System zone. A rule that exists only in an agent's instructions is not a guarded-action rule in the sense of this specification. Conformance check: the list in the Keel is not empty, and it covers at least spending, publishing, external communication, legal commitments, deletion and access changes. "Covers" means that for each listed category the record states who may approve it.
+
 ### 32.3 Audit stream
 
 Next to the entity event log, an Entity Keel keeps a separate **audit stream** — in plain terms, the security logbook — for high-volume access, security, and health records: authentication, access checks, context receipts, polls, and heartbeats. It belongs to the System zone, is append-only, is readable only by roles holding an audit right, and is included in full Keel Export Bundles within its retention. The audit stream has its own retention, set under the System zone's retention policies; context receipts and security records are retained at least as long as the events they relate to, because they serve compliance and disputes. An incident — an audit record that affects entity information, access, or availability, such as a grant used after expiry, repeated authentication failure, or an outage of a Keel-native function — is recorded in the event log with a reference to its audit records (Principle 22). The role holding the audit right defines which record types count as incidents, in the System zone's audit settings. Health checks report real state; routine heartbeats never fill the entity's History.
 
 ### 32.4 Erasure and retention dispositions
 
-"Deleted" is not one state. Records are dispositioned as **hidden** (kept but excluded from ordinary retrieval), **deleted** (content removed), **expired** (removed at the end of its retention period), **retained** (kept under an obligation or hold), or **cryptographically inaccessible** (the data exists but its key is destroyed), and the disposition is recorded. Because originals are policy-immutable and the event log is append-only, erasure removes or locks content while an event records that the erasure happened. For entities, legal retention obligations and legal holds often forbid deletion; an erasure request is resolved against them, not around them.
+"Deleted" is not one state. For erasure and retention, records are dispositioned as **hidden** (kept but excluded from ordinary retrieval), **deleted** (content removed), **expired** (removed at the end of its retention period), **retained** (kept under an obligation or hold), or **cryptographically inaccessible** (the data exists but its key is destroyed), and the retention disposition is recorded. Because originals are policy-immutable and the event log is append-only, erasure removes or locks content while an event records that the erasure happened. For entities, legal retention obligations and legal holds often forbid deletion; an erasure request is resolved against them, not around them.
 
 ## 33. Cross-Entity Collaboration
 
@@ -2372,7 +2550,7 @@ Portability has three dimensions: **state** (the information survives), **operat
 
 Every intake package — the usual vehicle for the pre-load step of the adoption path (§36) — carries a manifest, checksums, source-by-source provenance, scope, mapping, an uncertainty and loss report, and the **ownership basis** of each item (declared per collection where items share it): whether it belongs to the entity, a founder or employee personally, a contractor, a client, or another party ([Intellectual Property and Assets](#28-intellectual-property-and-assets)). Items with unresolved ownership stay `guarded_pending`. Third-party information is minimized.
 
-Every import, hydration, or intake produces an **import report**, logged as an event: imported, quarantined, rejected, and unresolved items (imported items remain unaccepted until accepted under Principle 29), conflicts, and connectors that need reauthorization. Imported agent definitions, reusable agent instructions, and connector definitions arrive **inactive** until separately authorized. Unknown fields are preserved or the import fails visibly; a merge import never silently overwrites, and conflicts are kept side by side for review.
+Every import, hydration, or intake produces an **import report**, logged as an event: imported, quarantined, rejected, and unresolved items (imported items are in the record at the level of whoever added them; importing confirms nothing, Principle 29), conflicts, and connectors that need reauthorization. Imported agent definitions, reusable agent instructions, and connector definitions arrive **inactive** until separately authorized. Unknown fields are preserved or the import fails visibly; a merge import never silently overwrites, and conflicts are kept side by side for review.
 
 > **Templates and bundles are secret-free by design.** Credentials, API keys, and tokens are never baked into a Keel Template or carried in an Export Bundle; the entity supplies them at provisioning time. The template's configuration reference should distinguish required from optional configuration, state where each credential is obtained, and be legible to both humans and agents — the same document that onboards a person should be executable guidance for a provisioning agent.
 
@@ -2389,6 +2567,16 @@ For an entity, portability is not only a data right — it is a continuity mecha
 
 Originals and events require versioned, tested backup. The audit stream is backed up with the events, within its retention. Knowledge objects require version history. Derived data may be excluded from backup where rebuild instructions exist. Recovery must be rehearsed: a backup that has never been restored is a hypothesis, not a continuity plan. A restore report distinguishes restored data from working Keel-native functions, and rebuild instructions must be executable by a provisioning agent, not only readable by people.
 
+### 35.5 Handing over or forking part of the communication history
+
+Part of an entity's communication history can be handed over or forked, for example when a team or product is spun out. The unit is a **filtered section**: the part of the communication history selected by a stated filter, such as one topic, one team's communication, or one agent identity's human-facing history. Handing over other parts of the record follows the rest of this section (§35.1, §35.2).
+
+- **Origin is recorded.** The section records the entity it came from, the filter used and the point in the order where it was cut. It keeps the original identifiers as references. After the cut it grows as its own history under the receiving entity, and each entity keeps its own source truth (§33.3).
+- **It is a decision.** Handing over or forking is decided under the entity's decision rules (§23.8) and has a decision record. It discloses entity information, so an entity normally lists it among its guarded actions (§32.2).
+- **Boundaries apply.** Restricted items go only where their rules permit, and the existence of what is left out is not revealed (§15.7). Being able to move an agent identity or a tool gives no right to move restricted information with it.
+- **The source keeps its record.** Removing anything from the source is a separate decision under retention (Principle 31, §32.4).
+- A section is carried as a scoped Keel Export Bundle. It is secret-free, and agent definitions in it arrive inactive (§35.2).
+
 ## 36. Minimum Viable EIOS
 
 A minimum viable EIOS for a small organization includes:
@@ -2403,7 +2591,7 @@ Originals preservation, event log, knowledge objects, derived summaries, system 
 
 #### Communication capture
 
-Meeting summaries, decision records, email or channel ingestion, action item extraction, approval tracking.
+Meeting summaries, decision records, email or channel ingestion, action item extraction, approval tracking, and the one communication history they feed (§24.9), which in its minimum form needs no connector.
 
 #### Actor model
 
@@ -2423,7 +2611,7 @@ Agreement register, obligation tracking, renewal dates, legal review flags, cont
 
 #### Governance basics
 
-Approval records, sensitive and guarded handling, hard boundaries, soft boundary rules, need-to-know sharing, one coarse access grant per agent, write receipts, and a grounding check.
+Approval records, the entity's decision rules, sensitive and guarded handling with the guarded-action list held in the Keel, hard boundaries, soft boundary rules, need-to-know sharing, one coarse access grant per agent, write receipts, and a grounding check.
 
 #### Self-improving loops
 
@@ -2449,12 +2637,12 @@ pre-load context → informed first engagement → scope ratified with stakehold
 
 #### Minimum forms of the governance and integrity rules
 
-The main rules added in v1.4 have minimum forms. A small entity meets them in the first column and grows into the second when the trigger occurs.
+The main rules added in v1.4 and v1.5 have minimum forms. A small entity meets them in the first column and grows into the second when the trigger occurs.
 
 | Rule | Minimum form from day one | When triggered |
 | --- | --- | --- |
 | Content is data (P28) | Agent tools and grants live only in System-zone definitions. | — |
-| Acceptance (P29, §17.6, §20.2) | A `status` field and an acceptance line in the log. | Full outcome vocabulary when agents produce volume. |
+| Credibility levels and confirmation (P29, §17.6, §20.2) | Each item shows who added it and who confirmed it; a confirmation line in the log. | Full disposition and outcome vocabulary when agents produce volume. |
 | One authoritative source (P30, §17.5) | One authority declaration per collection; moves done in batches. | Item-level `authority` blocks when items diverge from their collection. |
 | Revocation (P31) | Revoking a token or key ends access. | — |
 | Identities (§13.5) | Entity, actor, agent-definition, and processor ids. | Hosting-account and operator ids with Keel Managed or several hosts. |
@@ -2469,6 +2657,23 @@ The main rules added in v1.4 have minimum forms. A small entity meets them in th
 | Erasure dispositions (§32.4) | — | At the first personal-data obligation or erasure request. |
 | Keel boundaries (§34.6) | A one-page declaration of which components are Keel-native. | Operator rules only for Keel Managed. |
 | Intake package and import report (§35.2) | Package-level manifest and ownership default when pre-loading. | Item-level ownership and loss reports at multi-source scale. |
+| Owner (§13.3) | The entity's owners named, each with the decision rights held. | — |
+| Delegated adding (§13.2) | — | When an owner wants statements entered without doing the entry. |
+| Member type (§24.6) | — | At the first channel with both human and agent participants, where the entity has decided to disclose. |
+| Automatic recording (§17.1) | One place to leave material, one accountable recorder, and a periodic sweep. | — |
+| Decision rules (§23.8) | A short statement of who decides what and what makes a decision official. | — |
+| Routines (§23.9) | — | At the first scheduled or event-triggered agent work. |
+| Guarded actions in the Keel (§32.2) | A list in the Keel covering spending, publishing, external communication, legal commitments, deletion and access changes. | — |
+| Open questions (§31.2) | One visible list of open questions. | — |
+| Typed links (serves, made of, depends on, peer) (§8.6) | Every active project and process names what it serves. | The other link kinds when items are held as structured records. |
+| Unlinked flag and question (§8.6) | Items with no upward link are listed and the question is put to the owners. | — |
+| Priority among objectives (§8.6) | — | When work competes for capacity or cost. |
+| Agent records as foundation records (§8.5, §13.5) | The roster, each agent's role definition, skills and working rules are in the Keel as full text, without secrets. | — |
+| Communication history (§24.9) | Messages between the entity's humans and agents are kept once, in order, with sender and time. A new tool or session adds to the same history. | — |
+| Teams, memberships and assignments (§13.6) | — | At the first team, or when a role first changes holder. |
+| Bindings (§24.10) | — | When a second tool shows or writes the same communication. |
+| Channel rules (§24.6) | — | At the first channel where speech is captured or agent-to-agent exchanges are shown to humans. |
+| Shared by default; hard boundaries (§15.7) | — | Where the entity shares by default (recommended for a small entity): one declared default internal grant. Hard boundaries from the first data class it excludes. |
 
 ## 37. Naming and Terminology Mapping
 
@@ -2479,7 +2684,7 @@ EIOS and Weave terms should remain stable across implementations even when under
 | EIOS | The open entity information framework. | PIOS | Entity-centered rather than person-centered. |
 | Keel | The packaged implementation running the entity information core. | Core | Renamed; structural-nautical metaphor for entity continuity. |
 | Weave | The entity context blueprint: organizing canon for meaning, naming, classification. | Cotton | Renamed; extends the fiber metaphor — personal fiber woven into entity fabric. |
-| Entity Keel | An entity's own running instance and private source of truth. | Core Self | Renamed; owner is the entity/governance, not a person. |
+| Entity Keel | An entity's own running instance and private source of truth. | Core Self | Renamed; the instance belongs to the entity and its governance, not to a person. |
 | Keel Managed / Keel Self-Hosted | Deployment profiles. | Core Managed / Core Self-Hosted | Pattern inherited directly. |
 | Entity Core | Two senses: (1) the innermost circle layer — the entity's private trust boundary; (2) the public initiative that publishes EIOS (entitycore.org). | Core Self (as circle center) | Dual use is deliberate and documented: the circle-layer sense applies inside framework text; the initiative sense applies publicly. The instance is always "Entity Keel". |
 | Entity circles | Entity Core → Internal → Extended → Served World → Outer. | Circle (Core Self → Inner → Extended → Outer) | Adds Served World as a distinct circle; renames Inner to Internal. |
@@ -2500,12 +2705,42 @@ EIOS and Weave terms should remain stable across implementations even when under
 | Self-improving entity loops | Governed observe→interpret→decide→act→measure→improve cycles. | — | EIOS-native; the signal-to-action lifecycle, multidisciplinary routing, and operational surfaces generalize the Pulse CXM signal-to-action model. |
 | Entity operating rhythm | How goals, projects, meetings, decisions, reviews, and agent work move through time. | Dynamic Scheduling Model | Inherited pattern, generalized from personal scheduling to entity cadences. |
 | Component roles and Keel boundaries | Keel-native functions vs independent consumers vs external resources vs operator control plane; placement answered separately. | Hosting, Core boundaries, and portability principles (post-fork PIOS working draft, adopted 2026-11-21) | Adapted to entities; adds operator separation for Keel Managed. |
-| Authority transition, one authoritative source (P30) | Governed switch of authority with one canonical side throughout; per-item or per-collection authority. | Operating-document authority and bounded adoption (post-fork PIOS working draft, adopted 2026-11-21) | Switch decided by the role holding the decision right, not the owner alone. |
+| Authority transition, one authoritative source (P30) | Governed switch of authority with one canonical side throughout; per-item or per-collection authority. | Operating-document authority and bounded adoption (post-fork PIOS working draft, adopted 2026-11-21) | Switch decided by the role holding the decision right, not by a single owner as in PIOS. |
 | Access grant / data-use terms, revocation (P31) | Explicit grants binding actor, purpose, data class, operation, recipients, retention; terms set by governance. | Integration governance: grants, terms, and revocation (post-fork PIOS working draft, adopted 2026-11-21) | Terms approved by the governance layer or operational owner; revocation keeps contributed records. |
 | Context receipt, audit stream (P22) | Audit record of every disclosure of entity context, in a separate audit stream. | Integration governance: context receipts and audit events (post-fork PIOS working draft) and an organizational deployment outside EIOS (adopted 2026-11-21) | Kept as references, not copies; P22 amended so telemetry lives in the audit stream. |
 | Keel Intake Package | Source-composed entry package with ownership basis and import report. | Portability package (post-fork PIOS working draft, adopted 2026-11-21) | Ownership basis extended to founders, employees, contractors, and clients. |
 | Content is data (P28) | Retrieved content can never by itself grant or widen authority. | Integration governance: retrieved content is data (post-fork PIOS working draft, adopted 2026-11-21) | Made a governing principle; verified channel approvals remain actor acts. |
-| Acceptance of work outputs (P29, §17.6) | Outputs are preserved on arrival but accepted only explicitly or by a standing rule. | Promoting working artifacts to canonical state (post-fork PIOS capability definition, adopted 2026-11-21) | Named "acceptance" to stay distinct from source promotion (§17.3). |
+| Confirmation of work outputs (P29, §17.6) | Outputs are in the record on arrival at the level of whoever added them; the level rises only through explicit confirmation by an owner, or by an agent under delegation or a standing rule. | Promoting working artifacts to canonical state (post-fork PIOS capability definition, adopted 2026-11-21) | Named "acceptance" in v1.4; since v1.5 expressed as confirmation and levels of credibility. Stays distinct from source promotion (§17.3). |
+| Level of credibility (§20.2) | Agent added / owner added / owner confirmed, derived by the Keel from who added and who confirmed an item; with a separate disposition and flags. | — | EIOS-native (v1.5); replaces the v1.4 knowledge status vocabulary. |
+| Owner (§13.3) | A human who holds the matching decision right for the matter at hand. | — | EIOS-native (v1.5); distinct from the PIOS owner, from the stakeholder role of owner (§10.2), and from the operational owner (§23.3). |
+| Foundation records (§8.5, §13.5) | The entity's Entity DNA statements, founding decision, decision rights and decision rules, guarded-action list, and the records of how its agents work (roster, role definitions and assignments, skills, routines, working rules), all held in the Keel. | — | EIOS-native (v1.5); extended to agent records. |
+| Typed link (§8.6) | A link between items by kind: serves, made of, depends on, peer. | — | EIOS-native (v1.5); the untyped `related_*` fields remain. |
+| Unlinked item (§8.6) | An item with no upward link; recorded at once, flagged, and raised as a question for the owners. | — | EIOS-native (v1.5). |
+| Priority (§8.6) | The owners' ranking of objectives and top-level measures, inherited by everything that serves them. | — | EIOS-native (v1.5). |
+| Decision rules (§23.8) | The entity's own documented way of officially deciding; an item is shown as decided only under them. | — | EIOS-native (v1.5). |
+| Routine (§23.9) | A standing arrangement that starts agent work on a schedule or event; grants no authority. | — | EIOS-native (v1.5). |
+| Disposition (§20.2) | Current, set aside, deferred or conflicted; set separately from the level. | — | EIOS-native (v1.5); distinct from transition-time disposition (§17.4) and retention dispositions (§32.4). |
+| Delegated adding (§13.2, §23.7) | An owner delegates the adding of material to a named agent; shown as added by ⟨owner⟩ via ⟨agent⟩. | — | EIOS-native (v1.5). |
+| Automatic recording (§17.1) | Decisions, owner statements and finished work reach the Keel without an owner asking each time. | — | EIOS-native (v1.5). |
+| Member type (§24.6) | Each channel participant marked at least as a human or as an agent identity. | — | EIOS-native (v1.5). |
+| Open questions (§31.2) | One visible list of what agents could not resolve from the record; a Keel record. | — | EIOS-native (v1.5). |
+| Guarded-action list (§32.2) | The entity's list of guarded actions, held as a record in the Keel's System zone. | — | EIOS-native (v1.5). |
+| Communication history (§24.9) | The entity's one chronological history of human-facing communication; a record domain of the Keel. | Unified Communication History (PIOS repository working draft, December 2026) | Belongs to the entity; decisions and knowledge keep their own records. Distinct from the event log (§18.1) and Entity History (§18.5). |
+| Working record (§24.9) | Delegation, drafts, tool calls, session logs and, by default, exchanges between agents; referenced from messages, not part of the communication history. | Unified Communication History | Kept under the System zone's retention policies, at their own level of detail. |
+| Access, use, disclosure (§15.7) | Three separate questions: may the actor obtain the original, may it inform this purpose, what may be communicated to whom. | Unified Communication History | Mapped to the existing control axes and grants; non-revelation subject to the visibility axis. |
+| Boundary reference (§15.7) | A reference on an item or message to a boundary rule held in the System zone. | Unified Communication History | Independent of sensitivity (§32.1). |
+| Maintained perspective (§24.11) | A derived view of the communication history kept continuously up to date; chosen by permanence. | Unified Communication History | The entity's perspective is the default source of Entity History for communication; Entity History may draw on more. |
+| Channel rules (§24.6) | What a communication channel is for, its circle scope and identity-assurance expectation, whether and how speech is captured, and whether agent-to-agent exchanges shown to humans are included. | — | EIOS-native (v1.5); a System-zone record. |
+| Agent identity (§13.5) | The lasting identity of an agent, through changes of definition, role, runtime and tool. | PAL, Portable Agent Layer (a Pal) | EIOS term stays "agent identity". |
+| Agent roster (§13.5) | The agent identities acting for the entity, with their current assignments. | — | EIOS-native. |
+| Team (§13.6) | A record of a named group with a purpose and dated memberships of humans and agent identities; it may have more than one human. | — | Distinct from a communication channel, a topic and a project; has no communication history of its own. |
+| Membership (§13.6) | A dated relationship between an actor, human or agent identity, and the entity or a team. | — | Does not grant access. |
+| Assignment (§13.6) | A dated relationship between a role and its holder, human or agent identity, with the role revision in force. | PAL (assignment); team package document | Narrower than PAL's assignment, which also carries mandate and scope. |
+| Team manager (§13.6) | A human assigned to a team who decides how it is set up and run, within the decision rights the entity's rules give. | Team package document | In an entity, bounded by decision rights; reserved matters go to the holders of that right. |
+| Captured speech (§24.9) | Spoken communication entered in the communication history as messages, where it can be captured reliably; marked as such. | — | Detail and accuracy are set in the entity's rules for the communication channel. |
+| Version-bound copy (§13.5, §17.4) | The full text of an externally governed skill or document in use, held in the Keel as a marked copy with origin and known rights. | — | The outside source stays the authority for the content. |
+| Connection point, binding (§24.10) | The points where a tool attaches to the communication history; a recorded mapping from the tool's identifier, labelled with its tool, to one of them. | Unified Communication History | Where the mapping is stored is an implementation choice; channel identities (§24.7) are one such place. |
+| Filtered section (§35.5) | A part of the communication history selected by a stated filter, handed over or forked with its origin recorded. | Unified Communication History | A decision under the entity's decision rules. Other parts of the record follow the existing §35 text. |
 | Distinct identities and agent parts (§13.5) | Entity, actor, agent definition, runtime, hosting account, operator, processor kept apart. | Integration governance: identity separation; agent definition vs runtime (post-fork PIOS working draft, adopted 2026-11-21) | Entity identity survives host and operator changes. |
 | Controlled disclosure (§15.6) | Metadata, most-restrictive, authorize-before-sending, and copy rules. | Controlled-disclosure profile (PIOS working draft, unpublished when adopted 2026-11-21) | Visibility stays a separate axis. |
 | Receipts and idempotency (§18.6) | Write receipts; portable idempotency keys; timeouts are not rejections. | Distribution and compatibility: idempotency keys (post-fork PIOS working draft) and an organizational deployment outside EIOS (adopted 2026-11-21) | — |
@@ -2571,6 +2806,8 @@ Since v1.4, principles PIOS learned after the fork are adopted only as dated, at
 ### 39.3 Document status
 
 EIOS 1.0, Keel, and Weave — Master Documentation. Working master v1.0, generated 2026-07-08 from the EIOS Framework working draft, restructured into the master documentation format with inherited sections (inbound flow, correction and reversion events, entity glossary, earned autonomy, portability) incorporated at fork. Names ratified 2026-07-08: EIOS / Keel / Weave / Entity Keel / Keel Managed / Keel Self-Hosted.
+
+Revision v1.5 (2026-12-17): credibility levels and operating practice, by owner direction of 2026-12-17, from practice in setting up and using an Entity Keel. Levels of credibility (agent added, owner added, owner confirmed), with a separate disposition and flags, replace the v1.4 knowledge status vocabulary (Principle 29 restated; §17.6 retitled work-output confirmation; §18.6, §20.2, §20.6, §35.2). Owner defined (§13.3). Agent memory enters the record at the level of whoever added it (§13.5). Knowledge and work outputs do not wait as proposals; proposals remain for entity decisions, sharing, cost, external commitments and governance (§23.7 opening). Decided follows from the entity's own decision rules (new §23.8; cross-reference in §24.4). Delegated adding (§13.2, §23.7). The Keel as the entity's single source of truth (Principle 30). Automatic recording (§17.1). Routines (new §23.9). The guarded-action list as a Keel system record, with a conformance check (§32.2). Member type on channels (§24.6). Open questions (§31.2). Company DNA skill added as the working method for Entity DNA (§8.5, `docs/skills/company-dna/SKILL.md`), adapted from Startup Commons with the permission of its rights holder. Foundation records defined (§8.5). Levels, typed links, path to the top for all work and cost, unlinked flag, priority among objectives, tiers of process measures (§8.3, §8.6). The mapping from the reference implementation's stored identifiers to the levels shown (§20.2); `reviewed` dropped and `superseded` now a flag. Older uses of "owner" and "disposition" qualified so they are not read as the newly defined terms (owner: §14.3, §19.4, §20.2, §23.3, §24.7, §26.3, §37; disposition: §17.4, §32.4). Learning loop wording aligned (§25.2). Minimum forms and mapping rows updated (§36, §37). The Keel reference implementation still implements the v1.4 vocabulary, including its stored identifiers, and follows in a later release. Companion documents updated: Minimum Viable EIOS v1.2, Entity Glossary v1.1. Additions of 2026-12-18, by owner direction and published together with the above as v1.5, adopted under the fifth rule of §2.3 from the Unified Communication History and PAL (Portable Agent Layer) working drafts in the PIOS repository (December 2026) and adapted to entities: the communication history as a record domain of the Keel (new §24.9), with the event type `message_recorded` (§18.3) and channel rules (§24.6); connection points and bindings (new §24.10); maintained perspectives (new §24.11; one sentence in §18.5); access, use and disclosure, with the default internal grant (new §15.7); agent identity, and the agent roster, role definitions and assignments, skills, routines and working rules as foundation records (§8.5, §13.5), with version-bound copies of externally governed texts (§17.4); teams, memberships, assignments and the team manager (new §13.6); handing over or forking part of the communication history (new §35.5); minimum forms and mapping rows (§36, §37). Companion document added: Business in a Box v0.1.
 
 Revision v1.4 (2026-11-21): adoption of post-fork learnings, by owner direction of 2026-11-21. Relationship: a fifth rule allowing EIOS to adopt later PIOS learnings as dated, attributed adaptations (§2.3, §39.1). Principles: Principle 22 amended (telemetry in a separate audit stream); new Principles 28–31 (content is data; producing is not accepting; one authoritative source at a time; revocation ends access, not the record). Sections: distinct identities and agent parts (§13.5); access grants, data-use terms, and controlled disclosure (§15.6); integration definitions with permitted processors and staged authorization (§17.2); external references for code and governed documents (§17.4); authority transition and work-output acceptance (§17.5–17.6); receipts and idempotency (§18.6); knowledge authority block and status vocabulary, concurrent editing, recorded vs true (§20.2, §20.5–20.6); no self-approval with a founding-decision bootstrap (§23.5); learning separate from adaptation (§25.2); grant-bounded retrieval, verified grounding, and context receipts (§31); audit stream and erasure dispositions (§32.3–32.4); Keel boundaries and component roles (§34.6); portability dimensions, Keel Intake Package, import and restore reports, and secret-free connector configuration (§35); minimum forms of the new rules and grounding before agents answer (§36); new mapping rows (§37). Sources: PIOS working drafts published after the fork, three PIOS items still unpublished at the time of adoption (controlled disclosure in §15.6, recorded vs true in §20.6, the availability terms in §34.6), and lessons from an organizational assistant deployment outside EIOS (verified grounding in §31.2, write receipts in §18.6, telemetry outside the event log in §32.3). The source items are drafts; adopting them gives them EIOS standing as working-master text only, to be refined by evidence from the first Keel instances. Companion documents updated: Minimum Viable EIOS v1.1, Portability and Export v1.1.
 
