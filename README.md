@@ -14,7 +14,7 @@ This repository is the **canonical source** of the EIOS specification (decided 2
 
 Everything around the spec — the initiative, origin and PIOS lineage, naming rationale, canonical-source policy, licensing model, project structure, and roadmap — is in **[ABOUT.md](ABOUT.md)**.
 
-Standalone documents expanding the spec live in [`docs/`](docs/): [Minimum Viable EIOS](docs/minimum-viable-eios.md), [Weave — Entity Context Blueprint](docs/weave-entity-context-blueprint.md), [Recognized Entity Views](docs/recognized-entity-views.md), [Portability and Export](docs/portability-and-export.md), and [The Entity Glossary](docs/entity-glossary.md).
+Standalone documents expanding the spec live in [`docs/`](docs/): [Minimum Viable EIOS](docs/minimum-viable-eios.md), [Weave — Entity Context Blueprint](docs/weave-entity-context-blueprint.md), [Recognized Entity Views](docs/recognized-entity-views.md), [Portability and Export](docs/portability-and-export.md), and [The Entity Glossary](docs/entity-glossary.md). The [Company DNA skill](docs/skills/company-dna/SKILL.md) is the working method for Entity DNA (spec §8.5). [Business in a Box](docs/business-in-a-box-v0.1.md) shows how EIOS, PAL (Portable Agent Layer) and the unified communication history compose for an entity.
 
 A navigable HTML render of the spec is served at [entitycore.org/eios/master](https://entitycore.org/eios/master) (source: [`spec/eios-1.0-master-documentation.html`](spec/eios-1.0-master-documentation.html) — generated from the markdown by [`tools/render_html.py`](tools/render_html.py); the markdown wins on any divergence).
 
@@ -41,7 +41,7 @@ An EIOS-compliant core preserves originals, records events append-only, maintain
 
 ## Status
 
-Working master v1.4 (2026-11-21; v1.0 generated 2026-07-08). Names ratified: EIOS / Keel / Weave / Entity Keel / Keel Managed / Keel Self-Hosted. The framework is early and being drafted openly — see [entitycore.org](https://entitycore.org) for the initiative.
+Working master v1.5 (2026-12-18; v1.0 generated 2026-07-08). Names ratified: EIOS / Keel / Weave / Entity Keel / Keel Managed / Keel Self-Hosted. The framework is early and being drafted openly — see [entitycore.org](https://entitycore.org) for the initiative.
 
 ## Origin and attribution
 

@@ -1,6 +1,6 @@
 # Minimum Viable EIOS
 
-`Status: v1.1 (2026-11-21)` `Expands: spec §36` `License: CC BY 4.0`
+`Status: v1.2 (2026-12-18)` `Expands: spec §36` `License: CC BY 4.0`
 
 The smallest useful entity memory an organization can adopt — and how to adopt it. This guide expands [§36 of the EIOS master documentation](https://github.com/entity-core/eios/blob/main/spec/eios-1.0-master-documentation.md); the specification wins on any divergence.
 
@@ -69,7 +69,7 @@ Each component below names its purpose, its minimum form, and what it deliberate
 ### 8. Governance basics
 
 **Purpose:** decisions distinguishable from discussion; sensitive material handled deliberately.
-**Minimum:** decision records with rationale and alternatives; the decision-qualification criteria adopted (what counts as decided); sensitivity levels (normal / sensitive / guarded) applied; need-to-know sharing as the default posture; one coarse access grant per agent; write receipts; a grounding check.
+**Minimum:** decision records with rationale and alternatives; the decision-qualification criteria adopted and the entity's decision rules stated (what counts as decided, spec §24.4, §23.8); sensitivity levels (normal / sensitive / guarded) applied; the entity's list of guarded actions held as a Keel system record (spec §32.2); need-to-know sharing as the default posture; one coarse access grant per agent; write receipts; a grounding check.
 **Defer:** approval workflow tooling; earned-autonomy rules for agents.
 
 ### 9. Self-improving loops
@@ -95,7 +95,7 @@ pre-load context → informed first engagement → scope ratified with stakehold
 1. **Pre-load context.** Before involving stakeholders, gather what already exists — strategy documents, stakeholder lists, financials, agreements, notes — into the inbox and the foundation documents. The system should know the entity before the entity meets the system.
 2. **Informed first engagement.** The first stakeholder-facing session (a scoping workshop is the natural form) happens with the pre-loaded foundation in the room: stakeholders are recognized, current strategy is citable, and gaps become visible live.
 3. **Scope ratified with stakeholders.** Decide together — and record as decisions — what the MVE will and will not do first. This is also the first exercise of the decision-record practice.
-4. **Minimal viable instance.** Stand up the ten components at their minimum forms, scoped to the ratified ambition. Before any agent or channel answers on the entity's behalf, run the grounding check questions and confirm writes return receipts (spec §31.2, §18.6). The spec's "Minimum forms" table in §36 lists the day-one form of the main v1.4 rules.
+4. **Minimal viable instance.** Stand up the ten components at their minimum forms, scoped to the ratified ambition. Before any agent or channel answers on the entity's behalf, run the grounding check questions and confirm writes return receipts (spec §31.2, §18.6). The spec's "Minimum forms" table in §36 lists the day-one form of the main v1.4 and v1.5 rules.
 5. **Expand by loop.** Growth follows the self-improving loops: each cycle adds sources, views, structure, or agent autonomy only where the previous cycle earned it. Resist expanding all ten components simultaneously.
 
 ## Common failure modes
@@ -117,7 +117,16 @@ pre-load context → informed first engagement → scope ratified with stakehold
 - [ ] Customer segments, JTBD, and signals being captured with sources
 - [ ] Budget/actuals, runway, and financial guarded actions in place
 - [ ] Agreement register with obligations and renewal dates
+- [ ] The entity's owners are named, each with the decision rights held
+- [ ] The entity's decision rules stated (who decides what, and what makes a decision official)
+- [ ] A recording arrangement in place: one place to leave material, an accountable recorder, a periodic sweep
+- [ ] One visible list of open questions, kept as a Keel record
+- [ ] Retrieval shows the level of credibility of what it returns
+- [ ] Every active project and process names what it serves; unlinked items are flagged
 - [ ] Sensitivity levels and need-to-know sharing applied
+- [ ] The list of guarded actions in the Keel is not empty and covers at least spending, publishing, external communication, legal commitments, deletion and access changes (a rule that exists only in an agent's instructions does not count)
+- [ ] The agent roster, role definitions, skills, routines and working rules are in the Keel as full text, current and without secrets (a rule that exists only in a tool's configuration does not count)
+- [ ] One communication history: messages between humans and agents kept once, in order; no tool or session starts another
 - [ ] Two loops running and closing
 - [ ] History, decision log, and risk register readable by a newcomer
 - [ ] One coarse access grant per agent; the founding decision approved the first grants
