@@ -2016,6 +2016,8 @@ Spoken communication enters the communication history as messages only where it 
 Rules:
 
 - A message is recorded once, as sent, with its sender, the time it occurred and its place in the order in which the history accepted it (Principle 8). Topics, threads, teams, projects and goals are tags and associations on messages, not containers. Changing them never changes a message.
+- A message is recorded with what is actually known about it. When the sender cannot be determined, the message says so; the sender is never inferred from the most likely participant.
+- A message that an agent sent because of a schedule or another program, and not in answer to something a human had just written, is a **notice**. It is in the history like a reply and is marked as a notice, so that a view can show or leave out notices without losing replies.
 - The history may carry further kinds of tags, especially for filtering. The ones named here (topic, thread, participant, team, project and boundary references) are the functional ones that connect to other records. An added tag type is a filter and never a control.
 - A new tool, session, agent runtime or reorganization never starts a new history.
 - The history accumulates from communication. Tasks, completion reports (§17.6), outcomes and structured updates are separate records. They link to the messages that communicated them and do not replace them. A summary of completed work communicated to a human is itself a message.
