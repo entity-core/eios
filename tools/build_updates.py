@@ -14,7 +14,7 @@ def rss(base):
         dt=datetime.datetime.fromisoformat(x['date']+'T09:00:00+00:00'); link=(x.get('links') or [{}])[0].get('url') or base
         body=e_(x['summary'])+(' Applies to: '+e_(x['applies_to']) if x.get('applies_to') else '')
         items.append('<item><title>%s</title><link>%s</link><guid isPermaLink="false">%s#%s-%d</guid><pubDate>%s</pubDate><category>%s</category><description>%s</description></item>'%(e_(x['title']),e_(link),e_(D['repo_url']),x['date'],len(E)-i,email.utils.format_datetime(dt),x['kind'],e_(body)))
-    return '<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>%s</title><link>%s</link><atom:link href="%sfeed.xml" rel="self" type="application/rss+xml"/><description>%s</description><language>en</language>\n%s\n</channel></rss>\n'%(e_(D['title']),e_(base),e_(base),e_(D['description']),'\n'.join(items))
+    return '<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>%s</title><link>%s</link><atom:link href="%sfeed.xml" rel="self" type="application/rss+xml"/><description>%s</description><language>en</language>\n%s\n</channel></rss>\n'%(e_(D['title']),e_(base+D.get('page_file','')),e_(base),e_(D['description']),'\n'.join(items))
 def page(base):
     rows=[]; month=None
     for x in E:

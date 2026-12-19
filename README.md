@@ -56,6 +56,6 @@ EIOS originated as a sibling framework to **PIOS** (Personal Information Operati
 
 ## What's new, and following this project
 
-- Human-readable updates and learnings: [WHATS-NEW.md](WHATS-NEW.md), also as a page with an RSS feed at <https://entitycore.org/updates/> (`updates/feed.xml` in this repository).
+- Human-readable updates and learnings: [WHATS-NEW.md](WHATS-NEW.md), also as a page with an RSS feed at <https://entitycore.org/updates/index.html> (`updates/feed.xml` in this repository).
 - **Have your agent follow this.** Give an agent a daily timer and this instruction: *Once a day, read the RSS feed at https://entitycore.org/updates/feed.xml and the latest commits of https://github.com/entity-core/eios. Summarize anything new since your last check in a few lines, and assess what, if anything, applies to my own organization's setup and what we would have to change to use it. If nothing is new, say so in one line.*
 - To add an entry: edit `updates/updates.json` and run `python3 tools/build_updates.py`.
