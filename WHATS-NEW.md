@@ -1,0 +1,24 @@
+# What's new
+
+What changed in the EIOS specification and what was learned from real implementations in organizations, in plain words. Updates are changes to the specification; learnings are practices that proved themselves in use.
+
+Human-readable page and RSS: `updates/index.html`, `updates/feed.xml`. Source of this file: `updates/updates.json` (run `python3 tools/build_updates.py`).
+
+**Have your agent follow this.** Give an agent a daily timer and this instruction:
+
+> Once a day, read the RSS feed at https://entitycore.org/updates/feed.xml and the latest commits of https://github.com/entity-core/eios. Summarize anything new since your last check in a few lines, and assess what, if anything, applies to my own organization's setup and what we would have to change to use it. If nothing is new, say so in one line.
+
+## December 2026
+
+- **2026-12-19 · Learning: Communication history: two clarifications from first use (§24.9)** A message is recorded with what is actually known: an undetermined sender is stated, never inferred. An agent's message started by a schedule or another program is a notice, marked as such so views can include or leave out notices. *Applies to: Any entity recording communication across several tools.* [Specification](https://github.com/entity-core/eios/blob/main/spec/eios-1.0-master-documentation.md)
+- **2026-12-19 · Learning: Working practices from first implementations (in the PIOS repository)** Practices generalized from running named agents and teams for real: a current active work list per agent, each agent's own view of the one history by period, learning in tiers with unlearning and alignment to the entity's goals, landscape views (considered, prioritized, active), and lessons from changing a running environment. They apply to entities as written. *Applies to: Organizations running agent teams.* [Document](https://github.com/peecos/pios/blob/main/docs/working-practices-from-first-implementations-v0.1.md)
+- **2026-12-18 · Update: Specification v1.5: credibility levels, communication history, boundaries, teams** Records carry a level of credibility (added by an agent, added by an owner, confirmed by an owner). An entity keeps one chronological history of its human-facing communication, to which tools attach through a few connection points. Access, use and disclosure boundaries, with sharing inside the entity as one declared default. Teams, memberships and dated role assignments. Business in a Box is described. *Applies to: Entities adopting agents as team members.* [Specification](https://github.com/entity-core/eios/blob/main/spec/eios-1.0-master-documentation.md) [Business in a Box](https://github.com/entity-core/eios/blob/main/docs/business-in-a-box-v0.1.md)
+## November 2026
+
+- **2026-11-21 · Learning: Specification v1.4: learnings adopted from PIOS after the fork** Principles that PIOS learned after the two frameworks separated are adopted as entity principles, each dated and attributed, with source labels for items published later. [Specification](https://github.com/entity-core/eios/blob/main/spec/eios-1.0-master-documentation.md)
+## July 2026
+
+- **2026-07-10 · Update: Specification v1.3: AI-native primacy** AI can only work properly with full context: agents working on fragments produce fragments. The specification leads with this. *Applies to: Leaders deciding how to bring AI into an organization.* [Specification](https://github.com/entity-core/eios/blob/main/spec/eios-1.0-master-documentation.md)
+- **2026-07-10 · Update: Four standalone documents and the minimum viable EIOS** Weave (the entity context blueprint), recognized entity views, portability and export, a glossary, and a guide to the smallest useful adoption. *Applies to: Small entities starting out.* [Minimum viable EIOS](https://github.com/entity-core/eios/blob/main/docs/minimum-viable-eios.md) [Weave](https://github.com/entity-core/eios/blob/main/docs/weave-entity-context-blueprint.md) [Portability](https://github.com/entity-core/eios/blob/main/docs/portability-and-export.md) [Glossary](https://github.com/entity-core/eios/blob/main/docs/entity-glossary.md)
+- **2026-07-10 · Update: Specification v1.1 and v1.2: gaps from the origin discussion; agent communication and authority** The first revisions close gaps found when the founding discussion was re-read, and add patterns for how agents communicate and what authority they act under. [Specification](https://github.com/entity-core/eios/blob/main/spec/eios-1.0-master-documentation.md)
+- **2026-07-09 · Update: EIOS 1.0 published** The Entity Information Operating System: the organizational sibling of PIOS, with Keel as its implementation and Weave as its context blueprint. This repository is the canonical source. [Specification](https://github.com/entity-core/eios/blob/main/spec/eios-1.0-master-documentation.md) [About](https://github.com/entity-core/eios/blob/main/ABOUT.md)
