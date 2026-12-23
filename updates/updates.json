@@ -6,6 +6,27 @@
  "follow_prompt": "Once a day, read the RSS feed at https://entitycore.org/updates/feed.xml and the latest commits of https://github.com/entity-core/eios. Summarize anything new since your last check in a few lines, and assess what, if anything, applies to my own organization's setup and what we would have to change to use it. If nothing is new, say so in one line.",
  "entries": [
   {
+   "date": "2026-12-23",
+   "kind": "learning",
+   "title": "Objectives and measures in practice: a draft document and two skills",
+   "summary": "From several years of use: the linked structure from objective to result is sound, and keeping it by hand was the limit; agents keep the records and a few standing views. A key result is complete only with start, target, time, a named independent source, what moves it and how it is judged. Value is measured from what people do, per feature, from reached to sharing; opinions are signals. Draft for review, not adopted.",
+   "applies_to": "Any entity that sets objectives or measures how its offering serves customers",
+   "links": [
+    {
+     "label": "Objectives and Measures in Practice",
+     "url": "https://github.com/entity-core/eios/blob/main/docs/objectives-and-measures-in-practice-v0.1.md"
+    },
+    {
+     "label": "Skill: Objectives and key results",
+     "url": "https://github.com/entity-core/eios/blob/main/docs/skills/okrs/SKILL.md"
+    },
+    {
+     "label": "Skill: Measuring value from behaviour",
+     "url": "https://github.com/entity-core/eios/blob/main/docs/skills/measuring-value/SKILL.md"
+    }
+   ]
+  },
+  {
    "date": "2026-12-19",
    "kind": "learning",
    "title": "Communication history: two clarifications from first use (§24.9)",
