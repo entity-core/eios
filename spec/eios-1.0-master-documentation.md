@@ -2,7 +2,7 @@
 
 A unified master document for the Entity Information Operating System framework, the Weave Entity Context Blueprint, and the Keel implementation — the AI-native information foundation that gives an entity's humans and AI agents full, governed context, and with it continuity, governance, value creation, and self-improving operations.
 
-`Generated: 2026-07-08` `Status: Working master v1.5 (2026-12-18)` `Framework: EIOS` `Implementation: Keel` `Context Blueprint: Weave` `License: CC BY 4.0`
+`Generated: 2026-07-08` `Status: Working master v1.6 (2026-12-23)` `Framework: EIOS` `Implementation: Keel` `Context Blueprint: Weave` `License: CC BY 4.0`
 
 ---
 
@@ -538,6 +538,16 @@ The statements belong to the entity's **foundation records**: its Entity DNA sta
 **Priority is set at the top.** The owners may rank the objectives, and the top-level measures, by what matters most. Everything beneath inherits the priority of what it serves; where work competes for capacity or cost, the item serving the higher-ranked objective goes first.
 
 **Objectives and measures.** Objectives with their key results measure progress toward a defined state and change with each period. Measures of how the entity's processes run stay the same over time and come in tiers: a top-level measure is fed by the measures of the processes beneath it. A key result may use a process measure; a process measure is not a goal.
+
+**A key result carries its definition.** A key result states what is measured and in which unit, a start value, a target value, the period it runs over, and the origin of its values: a named system or person from which the current value can be obtained, by hand or through an integration. It should also state what moves it besides the measured value (completed work or learning, and how these are counted), the rule by which the result is judged, and the one person or agent responsible for it. The origin should be someone or something other than those whose work the key result measures; where an entity is too small for that, the origin is still named, so that a reader can see where a value came from. An agent may fetch and record a value from its origin. A change of target, period or origin is a new revision of the definition, and earlier values stay as they were recorded. Where a measure has no origin yet, naming one and taking a first value from it comes before a target is set on it. Key result definitions and their current values are part of the Entity Performance Context (§21.5).
+
+**Measured values are recorded, not overwritten.** Each value of a key result or of a measure is recorded as an event (`measure_value_recorded`, §18.3) with the time or period it covers, its origin, and who or what recorded it. A wrong value is corrected by recording a new value that refers to the one it replaces; both stay in the record (Principle 8). Progress and trends are derived from these events. An absent value is not recorded or shown as zero. The minimum form is in §36.
+
+**Measuring value by what people do.** A measure of the value customers get should count what they do (use, continued use, payment, bringing others) rather than what they say about it. What they say (opinions, requests, reactions) stays an input to the customer signal loop (§26) and is acted on there.
+
+**Judging a result.** Whether a key result was reached is judged by the rule written on it. Where the entity's decision rules (§23.8) make that judgment a decision, it is recorded as one.
+
+The working practice, not part of this specification, is described in **Objectives and Measures in Practice** ([docs/objectives-and-measures-in-practice-v0.1.md](https://github.com/entity-core/eios/blob/main/docs/objectives-and-measures-in-practice-v0.1.md)), a draft with two skills: objectives and key results ([docs/skills/okrs/SKILL.md](https://github.com/entity-core/eios/blob/main/docs/skills/okrs/SKILL.md)) and measuring value from behaviour ([docs/skills/measuring-value/SKILL.md](https://github.com/entity-core/eios/blob/main/docs/skills/measuring-value/SKILL.md)).
 
 ## 9. Served World, Customers, and Market Context
 
@@ -1346,6 +1356,7 @@ Time field hierarchy: `source_original_time` is the immutable timestamp asserted
 - project_status_changed
 - task_completed
 - roadmap_updated
+- measure_value_recorded
 - feature_created
 - contract_signed
 - invoice_sent
@@ -2639,7 +2650,7 @@ pre-load context → informed first engagement → scope ratified with stakehold
 
 #### Minimum forms of the governance and integrity rules
 
-The main rules added in v1.4 and v1.5 have minimum forms. A small entity meets them in the first column and grows into the second when the trigger occurs.
+The main rules added in v1.4, v1.5 and v1.6 have minimum forms. A small entity meets them in the first column and grows into the second when the trigger occurs.
 
 | Rule | Minimum form from day one | When triggered |
 | --- | --- | --- |
@@ -2670,6 +2681,7 @@ The main rules added in v1.4 and v1.5 have minimum forms. A small entity meets t
 | Typed links (serves, made of, depends on, peer) (§8.6) | Every active project and process names what it serves. | The other link kinds when items are held as structured records. |
 | Unlinked flag and question (§8.6) | Items with no upward link are listed and the question is put to the owners. | — |
 | Priority among objectives (§8.6) | — | When work competes for capacity or cost. |
+| Key results and measured values (§8.6) | Each key result names what is measured, its start, target, period and origin; each value is a dated line with its origin, and a wrong value is struck through, not erased. | Values as events with corrections, and the judging rule and the responsible person or agent on every key result, when more than one person or agent works toward the objectives or an integration supplies the values. |
 | Agent records as foundation records (§8.5, §13.5) | The roster, each agent's role definition, skills and working rules are in the Keel as full text, without secrets. | — |
 | Communication history (§24.9) | Messages between the entity's humans and agents are kept once, in order, with sender and time. A new tool or session adds to the same history. | — |
 | Teams, memberships and assignments (§13.6) | — | At the first team, or when a role first changes holder. |
@@ -2719,6 +2731,9 @@ EIOS and Weave terms should remain stable across implementations even when under
 | Typed link (§8.6) | A link between items by kind: serves, made of, depends on, peer. | — | EIOS-native (v1.5); the untyped `related_*` fields remain. |
 | Unlinked item (§8.6) | An item with no upward link; recorded at once, flagged, and raised as a question for the owners. | — | EIOS-native (v1.5). |
 | Priority (§8.6) | The owners' ranking of objectives and top-level measures, inherited by everything that serves them. | — | EIOS-native (v1.5). |
+| Key result definition (§8.6) | What is measured and its unit, start, target, period and the origin of its values; and, where stated, what moves it, the judging rule and who is responsible. | — | EIOS-native (v1.6). |
+| Origin of a value (§8.6) | The named system or person a measured value is obtained from; distinct from source evidence (§18.2, §20.3) and from the authoritative source (Principle 30). | — | EIOS-native (v1.6). |
+| Measured value (§8.6) | A value of a key result or measure, recorded as an event with the time it covers, its origin and its recorder; corrected by a new value, never overwritten. | — | EIOS-native (v1.6). |
 | Decision rules (§23.8) | The entity's own documented way of officially deciding; an item is shown as decided only under them. | — | EIOS-native (v1.5). |
 | Routine (§23.9) | A standing arrangement that starts agent work on a schedule or event; grants no authority. | — | EIOS-native (v1.5). |
 | Disposition (§20.2) | Current, set aside, deferred or conflicted; set separately from the level. | — | EIOS-native (v1.5); distinct from transition-time disposition (§17.4) and retention dispositions (§32.4). |
@@ -2808,6 +2823,8 @@ Since v1.4, principles PIOS learned after the fork are adopted only as dated, at
 ### 39.3 Document status
 
 EIOS 1.0, Keel, and Weave — Master Documentation. Working master v1.0, generated 2026-07-08 from the EIOS Framework working draft, restructured into the master documentation format with inherited sections (inbound flow, correction and reversion events, entity glossary, earned autonomy, portability) incorporated at fork. Names ratified 2026-07-08: EIOS / Keel / Weave / Entity Keel / Keel Managed / Keel Self-Hosted.
+
+Revision v1.6 (2026-12-23): key results and measured values, by owner direction of 2026-12-23. Added to §8.6: what a key result's definition states, with the named origin of its values; measured values recorded as events and corrected by a new value, never overwritten; measuring customer value by what people do, with what they say staying an input to the customer signal loop (§26); judging a result by its written rule and, where the entity's decision rules say so, as a decision (§23.8); a pointer to the practice document and its two skills. Event type `measure_value_recorded`, which covers values of key results and of measures (§18.3). Minimum form and mapping rows (§36, §37). The section title, the correction and reversion events (§18.4) and the companion document Minimum Viable EIOS are unchanged. The Keel reference implementation does not yet hold key result definitions or measured values.
 
 Revision v1.5 (2026-12-17): credibility levels and operating practice, by owner direction of 2026-12-17, from practice in setting up and using an Entity Keel. Levels of credibility (agent added, owner added, owner confirmed), with a separate disposition and flags, replace the v1.4 knowledge status vocabulary (Principle 29 restated; §17.6 retitled work-output confirmation; §18.6, §20.2, §20.6, §35.2). Owner defined (§13.3). Agent memory enters the record at the level of whoever added it (§13.5). Knowledge and work outputs do not wait as proposals; proposals remain for entity decisions, sharing, cost, external commitments and governance (§23.7 opening). Decided follows from the entity's own decision rules (new §23.8; cross-reference in §24.4). Delegated adding (§13.2, §23.7). The Keel as the entity's single source of truth (Principle 30). Automatic recording (§17.1). Routines (new §23.9). The guarded-action list as a Keel system record, with a conformance check (§32.2). Member type on channels (§24.6). Open questions (§31.2). Company DNA skill added as the working method for Entity DNA (§8.5, `docs/skills/company-dna/SKILL.md`), adapted from Startup Commons with the permission of its rights holder. Foundation records defined (§8.5). Levels, typed links, path to the top for all work and cost, unlinked flag, priority among objectives, tiers of process measures (§8.3, §8.6). The mapping from the reference implementation's stored identifiers to the levels shown (§20.2); `reviewed` dropped and `superseded` now a flag. Older uses of "owner" and "disposition" qualified so they are not read as the newly defined terms (owner: §14.3, §19.4, §20.2, §23.3, §24.7, §26.3, §37; disposition: §17.4, §32.4). Learning loop wording aligned (§25.2). Minimum forms and mapping rows updated (§36, §37). The Keel reference implementation still implements the v1.4 vocabulary, including its stored identifiers, and follows in a later release. Companion documents updated: Minimum Viable EIOS v1.2, Entity Glossary v1.1. Additions of 2026-12-18, by owner direction and published together with the above as v1.5, adopted under the fifth rule of §2.3 from the Unified Communication History and PAL (Portable Agent Layer) working drafts in the PIOS repository (December 2026) and adapted to entities: the communication history as a record domain of the Keel (new §24.9), with the event type `message_recorded` (§18.3) and channel rules (§24.6); connection points and bindings (new §24.10); maintained perspectives (new §24.11; one sentence in §18.5); access, use and disclosure, with the default internal grant (new §15.7); agent identity, and the agent roster, role definitions and assignments, skills, routines and working rules as foundation records (§8.5, §13.5), with version-bound copies of externally governed texts (§17.4); teams, memberships, assignments and the team manager (new §13.6); handing over or forking part of the communication history (new §35.5); minimum forms and mapping rows (§36, §37). Companion document added: Business in a Box v0.1.
 
