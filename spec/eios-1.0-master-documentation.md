@@ -2,7 +2,7 @@
 
 A unified master document for the Entity Information Operating System framework, the Weave Entity Context Blueprint, and the Keel implementation — the AI-native information foundation that gives an entity's humans and AI agents full, governed context, and with it continuity, governance, value creation, and self-improving operations.
 
-`Generated: 2026-07-08` `Status: Working master v1.6 (2026-12-23)` `Framework: EIOS` `Implementation: Keel` `Context Blueprint: Weave` `License: CC BY 4.0`
+`Generated: 2026-07-08` `Status: Working master v1.7 (2026-12-23)` `Framework: EIOS` `Implementation: Keel` `Context Blueprint: Weave` `License: CC BY 4.0`
 
 ---
 
@@ -1869,6 +1869,10 @@ A body (a board, a meeting of owners) does not confirm items; it makes decisions
 
 A simple rule suits a small entity, for example: any owner decides alone as long as the decision is not hard to revert; matters that are hard to revert are decided together.
 
+**Weighing a matter.** Decision rules should weigh a matter rather than list kinds of things. What usually calls for more deciders or a more explicit record is: its size; how hard it is to undo; whether it is seen outside the entity, where the test is whether the entity would have to speak publicly a second time if it turned out wrong; and whether a customer is directly involved. A matter that stays inside the entity and is easily undone is not a foundational one, whatever kind of thing it is.
+
+**A decision carries its documented steps.** A decision covers the steps that were documented, before they are taken, as the way that kind of thing is carried out: in a skill, a working rule, a runbook, or the decision record itself. Carrying out those steps is not a further decision. They are done and then reported, with what was done and how it can be changed back. A step returns to whoever decides such matters only when it is not documented, when it is done clearly differently from what is documented, when by itself it is a weightier matter than the decision it follows from, or when it is on the entity's guarded-action list (§32.2). Grants, confirmation of items (§20.2) and the rule against self-approval (§23.5) apply to each step as they do to any other act.
+
 ### 23.9 Routines
 
 A **routine** is a standing arrangement that makes an agent do something on its own: on a schedule, or when a defined event happens. A routine is not a standing rule. A rule grants authority for a class of action; a routine only starts work, and the work it starts is bound by the agent's existing mandate, delegations and rules. A routine run is never an approval for a guarded action ([Guarded action contexts](#322-guarded-action-contexts)).
@@ -2650,7 +2654,7 @@ pre-load context → informed first engagement → scope ratified with stakehold
 
 #### Minimum forms of the governance and integrity rules
 
-The main rules added in v1.4, v1.5 and v1.6 have minimum forms. A small entity meets them in the first column and grows into the second when the trigger occurs.
+The main rules added in v1.4 to v1.7 have minimum forms. A small entity meets them in the first column and grows into the second when the trigger occurs.
 
 | Rule | Minimum form from day one | When triggered |
 | --- | --- | --- |
@@ -2735,6 +2739,7 @@ EIOS and Weave terms should remain stable across implementations even when under
 | Origin of a value (§8.6) | The named system or person a measured value is obtained from; distinct from source evidence (§18.2, §20.3) and from the authoritative source (Principle 30). | — | EIOS-native (v1.6). |
 | Measured value (§8.6) | A value of a key result or measure, recorded as an event with the time it covers, its origin and its recorder; corrected by a new value, never overwritten. | — | EIOS-native (v1.6). |
 | Decision rules (§23.8) | The entity's own documented way of officially deciding; an item is shown as decided only under them. | — | EIOS-native (v1.5). |
+| Documented steps (§23.8) | The steps written down, before they are taken, as how a kind of thing is carried out; covered by the decision they follow from. | — | EIOS-native (v1.7). |
 | Routine (§23.9) | A standing arrangement that starts agent work on a schedule or event; grants no authority. | — | EIOS-native (v1.5). |
 | Disposition (§20.2) | Current, set aside, deferred or conflicted; set separately from the level. | — | EIOS-native (v1.5); distinct from transition-time disposition (§17.4) and retention dispositions (§32.4). |
 | Delegated adding (§13.2, §23.7) | An owner delegates the adding of material to a named agent; shown as added by ⟨owner⟩ via ⟨agent⟩. | — | EIOS-native (v1.5). |
@@ -2823,6 +2828,8 @@ Since v1.4, principles PIOS learned after the fork are adopted only as dated, at
 ### 39.3 Document status
 
 EIOS 1.0, Keel, and Weave — Master Documentation. Working master v1.0, generated 2026-07-08 from the EIOS Framework working draft, restructured into the master documentation format with inherited sections (inbound flow, correction and reversion events, entity glossary, earned autonomy, portability) incorporated at fork. Names ratified 2026-07-08: EIOS / Keel / Weave / Entity Keel / Keel Managed / Keel Self-Hosted.
+
+Revision v1.7 (2026-12-23): decision rules in practice, by owner direction of 2026-12-23, from setting up and running agent teams in December 2026. Added to §23.8: weighing a matter by size, how hard it is to undo, outside visibility and customer involvement; a decision carries its documented steps, which are carried out and reported and return for a decision only in four named cases. One mapping row (§37). Nothing else is changed; an entity's own decision rules still govern.
 
 Revision v1.6 (2026-12-23): key results and measured values, by owner direction of 2026-12-23. Added to §8.6: what a key result's definition states, with the named origin of its values; measured values recorded as events and corrected by a new value, never overwritten; measuring customer value by what people do, with what they say staying an input to the customer signal loop (§26); judging a result by its written rule and, where the entity's decision rules say so, as a decision (§23.8); a pointer to the practice document and its two skills. Event type `measure_value_recorded`, which covers values of key results and of measures (§18.3). Minimum form and mapping rows (§36, §37). The section title, the correction and reversion events (§18.4) and the companion document Minimum Viable EIOS are unchanged. The Keel reference implementation does not yet hold key result definitions or measured values.
 
