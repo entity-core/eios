@@ -27,6 +27,27 @@
    ]
   },
   {
+   "date": "2026-12-23",
+   "kind": "learning",
+   "title": "More agent practices from first implementations (in the PIOS repository)",
+   "summary": "Published in the PIOS repository since 19 December and usable by entities as written: how a session joins a named agent, how responsibility is handed over and earlier history collected; a short role title after an agent's first name; restarting a thread's session, and proving an automation by its effect.",
+   "applies_to": "Organizations running agent teams",
+   "links": [
+    {
+     "label": "PAL adoption practices",
+     "url": "https://github.com/peecos/pios/blob/main/docs/pal-adoption-practices-v0.1.md"
+    },
+    {
+     "label": "PAL",
+     "url": "https://github.com/peecos/pios/blob/main/docs/pal-v0.1.md"
+    },
+    {
+     "label": "Working practices",
+     "url": "https://github.com/peecos/pios/blob/main/docs/working-practices-from-first-implementations-v0.1.md"
+    }
+   ]
+  },
+  {
    "date": "2026-12-19",
    "kind": "learning",
    "title": "Communication history: two clarifications from first use (§24.9)",
