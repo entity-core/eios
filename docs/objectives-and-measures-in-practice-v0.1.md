@@ -8,7 +8,11 @@
 actually do, whether it is getting there.** This document describes how an
 entity uses objectives, key results and measures day to day when agents keep
 the records. It adds practice to the chain the specification already defines
-(§8.6); it changes nothing in the specification.
+(§8.3, §8.6); it changes nothing in the specification, and where the two
+differ the specification wins. The records described here are part of the
+entity's Performance Context (§21.5), and the owner's standing view is the
+recognized OKRs view (§22). The parts on customers assume an entity that offers
+apps or services to people who can choose to use, pay for and share them.
 
 Two skills carry the working method: [Objectives and key results](skills/okrs/SKILL.md)
 and [Measuring value from behaviour](skills/measuring-value/SKILL.md).
@@ -21,18 +25,21 @@ complete units of product, tasks, iterations and the ideas that came up along
 the way, each a record linked to the next. Two things were learned.
 
 - **The linked structure is sound.** It forces all information to be logically
-  connected, so anything can be found and nothing floats free. Every part of it
-  proved itself in use.
+  connected, so anything can be found and nothing floats free. Every level was
+  used and proved its worth to those who worked at it.
 - **Keeping it by hand is too much for people.** Reporting competed with the
   work itself. One interface could not serve everyone: people deep in the
   detail valued the granularity, people steering at the top struggled with it.
   Getting information in, and getting it out again easily, was the limit, not
   the model.
 
-With agents this limit largely goes away, and that is what makes the full
-structure usable:
+With agents this limit is expected to largely go away, and that is what makes
+the full structure usable again. This is the working assumption the practice
+now tests:
 
 - Agents write the records as part of the work. Nobody reports separately.
+  The value of a measure still comes from its source (section 4), not from the
+  agent that records it.
 - A few standing views are kept current for each kind of reader. For an owner:
   the objectives, the key result values, and what needs a decision.
 - Everything deeper is asked for when it is needed, in whatever form helps.
@@ -41,39 +48,43 @@ structure usable:
 
 The specification gives the levels: purpose, vision, mission, strategy, the
 roadmap with its objectives and key results, projects and processes, their
-measures, and the work with its evidence (§8.3, §8.6). In practice the lower
-part reads:
+measures, and the work with its evidence (§8.3, §8.6). This practice keeps
+that chain and adds detail inside "the work" for an entity that builds apps or
+services:
 
-**roadmap → objective → key result → initiative or project → app or service →
-feature → task → iteration → result**
+**objective → key result → initiative or project → app or service → feature →
+task → iteration → result**
 
-- The **roadmap** that matters most is the entity's apps and services, each by
-  **version** and **readiness** (section 6).
+Processes and their measures stay as the specification has them.
+
+- Among the roadmap's items (§8.3), the product part is the entity's apps and
+  services, each by **version** and **readiness** (section 6).
 - An **initiative** is the size of a project or a milestone, never the size of
   a key result.
 - A **feature** is the smallest complete unit of what the entity offers: an
   ability that can be understood, used and judged by itself. Earlier practice
-  used the user story for this. A capability documented as a Capability
-  Requirements Document (CRD) is a more exact form of the same unit and suits
-  software that agents build and change continuously.
+  used the user story as this unit. A written definition of the ability, what
+  it requires and how success is seen, is a more exact form of the same unit
+  and suits software that agents build and change continuously.
 - An **iteration** records what was made, what feedback is asked and who is
   next.
-- A **discovery** is an idea that came up during the work. It is parked for
+- A **parked idea** is one that came up during the work. It is kept for
   assessment, not built at once.
 - A **milestone** is a time-boxed target of ambition: how many features, in
   which apps, to which version and readiness, by when. It scopes the work. It
   is not the measure.
 
-Direction runs from the roadmap to the objectives to the projects, not the
-other way. Objectives are for what is new or changing; work that already flows
-well needs none. They stay few enough to remember.
+Projects follow from objectives, not the other way. New objectives are set for
+what is new or changing. Work that already flows well gets no objective of its
+own: it keeps its existing path to the top (§8.6) and is watched by its process
+measures. Objectives stay few enough to remember.
 
 ## 3. Three strands
 
 An entity creates things (**what**), communicates about them effectively and
 accurately (**to whom**), to make its customers successful (**why**).
 
-The third strand is the measure of all the effort, and the reason the entity
+Making customers successful is the measure of all the effort, and the reason the entity
 earns its right to exist, together with everyone who makes it work, agents
 included. When objectives are set, no strand is left out. In the earlier use
 the objectives were written by one part of the organization and reflected that
@@ -85,18 +96,20 @@ part too much.
 | --- | --- |
 | What is measured | One measure |
 | Start value, target value, by when | Without these three there is nothing to calculate |
-| Source of the current value | A named system or person; not the agent or person whose work is being measured |
-| What moves it | The measured value only; or completed work also counts; or learning is the result. It depends on the work and is decided when the key result is defined |
+| Source of the current value | A named system or person; not the agent or person whose work is being measured. An agent may fetch and record the value; it does not produce it |
+| What moves it | The measured value only; or completed work also counts; or learning is the result. It depends on the work and is decided when the key result is defined, including how work or learning is counted |
 | How the result is judged | The written rule, and who gives the final judgment |
 | Lead | One person or agent |
 
 Three rules follow.
 
 - **No key result on a measure without a source.** Until the source is
-  connected, the key result is to connect it and take a baseline. Otherwise the
-  values stay empty, as they did in the earlier use.
+  connected, the key result is to have it connected and a baseline taken: a
+  preparation result, accepted knowingly. Otherwise the values stay empty, as
+  they often did in the earlier use.
 - **Progress** is (current − start) ÷ (target − start), kept between 0% and
-  100%. It also works for a measure that should go down. Linked work is shown
+  100%. It also works for a measure that should go down. A target equal to the
+  start value is not a key result. Linked work is shown
   beside the value and moves it only where the key result says so.
 - **The "how" may be written at more than one level:** on the key result as
   example initiatives, and in the work beneath it.
@@ -106,10 +119,11 @@ Three rules follow.
 Customer success is, in the end: **usage** (how often, how much), **continuing
 to pay**, and the value people experience, **seen in what they do**.
 
-**Measure behaviour. Do not ask opinions.** How people react to what is
-promised, how they move through the steps, their usage and their paying are
-measures. Likes, comments and what people say are **signals**: worth
-collecting, never reported as measures.
+**Measure value from behaviour, not from opinions.** How people react to what
+is promised, how they move through the steps, their usage and their paying are
+measures. Likes, comments and what people say are **signals**: valuable
+information to collect and act on (the customer signal loop, spec §26), never
+reported as measures of value.
 
 Value is experienced per feature, so the steps are counted per feature or group
 of features and summed per app:
@@ -124,7 +138,9 @@ of features and summed per app:
 Across features: the number of users, the number of features in use per user,
 and the speed of both. Growth is more people gaining value from more features.
 
-**Sharing is the highest sign of value.** A share is recorded with three things:
+**Sharing is the highest sign of value** where an offering can be shared. Where
+it cannot be shared in public, a recommendation that can be counted takes its
+place. A share is recorded with three things:
 
 | What | Levels, highest first |
 | --- | --- |
@@ -144,7 +160,7 @@ after it.
 
 ## 6. Version and readiness
 
-- **Version** counts what an app holds: its features.
+- An app's **version** counts what it holds: its features.
 - **Readiness** says how well those features deliver: how far people move
   through the steps, and how well promise and experience match. A feature whose
   users keep using it, pay and share it is at its most ready.
@@ -155,26 +171,28 @@ against other opportunities. The owners decide it.
 
 ## 7. Who decides, who judges
 
-Owners decide objectives, key results, targets and the measures that count
-(the entity's decision rules, spec §23.8). A result may be judged from
+Who decides objectives, key results, targets and the measures that count is
+set by the entity's decision rules (spec §23.8); normally its owners. A result may be judged from
 documentation or a skill that says how such results are judged, so owners are
 not the only ones who judge; the **final judgment is itself a decision** under
-the entity's decision rules. Tracking, taking a baseline and laying out views
-are working choices of whoever does the work.
+the entity's decision rules. Tracking, taking a baseline from sources already
+connected and laying out views are working choices of whoever does the work.
+Connecting a new source is a change of access and is decided as such.
 
 ## 8. Words for people outside
 
-The internal words of this practice are not used with customers. An entity
-keeps a short table and every text for outside follows it. For example:
+Internal words are not used with customers. An entity keeps a short table and
+every text for outside follows it. This document already uses the outside
+words. For example (a longer table is in the measuring skill):
 
 | Internal | Said outside |
 | --- | --- |
-| capability, CRD | feature |
+| capability, requirements document | feature |
 | value proposition | benefit: what is in it for them |
 | maturity | readiness |
 | funnel | the steps: heard of it, tried it, uses it, pays for it |
 
-## 9. Conformance questions
+## 9. Questions to check a set-up against
 
 1. Can every key result name its source, and is that source someone other than
    the one whose work it measures?
@@ -183,11 +201,17 @@ keeps a short table and every text for outside follows it. For example:
 4. Can an owner see objectives, values and open decisions on one screen without
    asking?
 5. Does every app list its features, its version and its readiness?
-6. Do the objectives cover all three strands?
+6. Do the objectives cover creating, communicating and customer success?
 
 ## 10. Not specified here
 
-How readiness levels are calculated from the steps; how sharing by word of
+How readiness levels are calculated from the steps; the order of the second and
+third reasons for sharing; how sharing by word of
 mouth is counted when it leaves no trace; item types for objectives, key
 results and measured values in the Keel reference implementation. These follow
 from use.
+
+---
+
+© 2026 Valto Loikkanen. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/),
+attribution to Valto Loikkanen / Entity Core. On EIOS, the specification wins.

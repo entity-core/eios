@@ -6,7 +6,7 @@ Blank formats for the records of the skill. Draft.
 
 - **Title:** a desirable state, for a named customer or group, with the value it brings. No number in it.
 - **Status:** on track / at risk / off track / done / dropped
-- **Lead:** one person
+- **Lead:** one person or agent
 - **Priority:** 1 to 3
 - **Type:** organization / team / personal
 - **Time dimension:** quarter / half year / year / longer
@@ -26,11 +26,11 @@ Blank formats for the records of the skill. Draft.
 
 - **Title:** the result, with its measure and its time
 - **Objective:** (linked)
-- **State:** planned / active / done / dropped
-- **Lead:** one person
-- **Quarter:** (linked record with dates)
+- **Status:** planned / active / done / dropped
+- **Lead:** one person or agent
+- **Period:** from, to
 - **What is measured:**
-- **Initial value / target value / current value:**
+- **Start value / target value / by when / current value:**
 - **Source of the current value:** who or what reports it (not the one whose work is measured)
 - **What moves it:** the measured value only / work completed also counts / learning is the result
 - **How the result is judged:** the written rule, and who gives the final judgment
@@ -47,7 +47,7 @@ Blank formats for the records of the skill. Draft.
 - **Title:** what is done to move the key result; the size of a project or a milestone
 - **Key result:** (linked)
 - **Lead:**
-- **State:** undefined / defined / active / done
+- **Status:** undefined / defined / active / done
 - **Timeframe:**
 - **Milestone:** (linked)
 - **What done looks like:**
@@ -64,7 +64,7 @@ Blank formats for the records of the skill. Draft.
 
 ## Feature
 
-- **Definition:** what it lets someone do, and how success is seen (a Capability Requirements Document where one is kept)
+- **Definition:** what it lets someone do, and how success is seen (a written requirements document where one is kept)
 - **Milestone:** (linked)
 - **Tasks, iterations:** (linked)
 
@@ -82,9 +82,9 @@ Blank formats for the records of the skill. Draft.
 
 **Tasks that follow:**
 
-**Discoveries or ideas from this iteration:** what should not be built as part of this work goes below as a discovery.
+**Ideas from this iteration:** what should not be built as part of this work goes below as a parked idea.
 
-## Discovery
+## Parked idea
 
 - **What:**
 - **Emerged from:** (iteration)
