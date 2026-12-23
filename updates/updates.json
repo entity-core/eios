@@ -8,8 +8,8 @@
   {
    "date": "2026-12-23",
    "kind": "update",
-   "title": "Specification v1.7: a decision carries its documented steps",
-   "summary": "Decision rules should weigh a matter by its size, how hard it is to undo, whether it is seen outside and whether a customer is involved. Once something is decided, the steps already documented for carrying it out are done and reported, not approved again; a step returns for a decision only when it is undocumented, clearly different, weightier than the decision itself, or a guarded action.",
+   "title": "Specification v1.7: a decision covers its documented steps",
+   "summary": "Decision rules may weigh a matter by its size, how hard it is to undo, whether it is seen outside and whether a customer is involved. A decision covers the steps plainly part of it and the steps already documented for carrying it out: they are done and reported, not decided again. It adds no authority: grants, standing rules, guarded actions and the rule against self-approval apply as before, and steps an agent documented for itself are not covered until confirmed.",
    "applies_to": "Entities where agents carry out decided work",
    "links": [
     {
