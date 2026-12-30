@@ -2,7 +2,7 @@
 
 `Status: draft v0.2 (2026-12-30; v0.1 2026-12-23) for maintainer review; not adopted. The file name keeps v0.1 so that existing links hold.`
 `Concept by Valto Loikkanen, December 2026`
-`Follows: specification v1.6` `Relates to: spec §8.5, §8.6, §21.5, §22, §23.8` `License: CC BY 4.0`
+`Follows: specification v1.6` `Relates to: spec §8.5, §8.6, §21.5, §22, §23.8, §23.9, §26` `License: CC BY 4.0`
 
 **Objectives say where the entity wants to be. Measures say, from what people
 actually do, whether it is getting there.** This document describes how an
@@ -71,8 +71,9 @@ Processes and their measures stay as the specification has them.
 - An **iteration** records what was made, what feedback is asked and who is
   next.
 - A **parked idea** is one that came up during the work. It is kept for
-  assessment, not built at once (section 9).
-- A **milestone** is a time-boxed target of ambition: how many features, in
+  assessment, not built at once (section 9). The word is used in its everyday
+  sense, not as the specification's `parked` state of a source.
+- A **milestone** is a dated target: how many features, in
   which apps, to which version and readiness, by when. It scopes the work. It
   is not the measure. A milestone or project is worked in three phases, each
   written down: **scope** (what will exist or improve, and how that is seen),
@@ -213,9 +214,9 @@ is worse. So each is recorded where it arises and assessed separately:
 
 1. **Is it clear enough to assess?** If not, it goes back to whoever raised it
    with a question.
-2. **Does it contribute to a current key result?** If so, it is activated: it
-   becomes a task in an existing project or milestone, or starts a new one, and
-   keeps its link to where it came from.
+2. **Does it contribute to a current key result?** If so, it is taken into
+   work: it becomes a task in an existing project or milestone, or starts a
+   new one. The idea and the new work stay linked.
 3. **If not, but it matters:** it is passed to whoever is responsible for the
    key results it would serve, with a date by which to assess it.
 4. **If not now, but perhaps later:** it gets a date to be looked at again,
@@ -236,8 +237,8 @@ purpose, cadence and usual participants:
 | Activity | Cadence | What it is for |
 | --- | --- | --- |
 | Progress update | as work is done | Sharing an iteration and asking for feedback |
-| Open call | weekly | What moved, what is in the way; parked ideas of small weight |
-| Check-in on key results | every one or two weeks | Current values from their sources, confidence |
+| Team call | weekly | What moved, what is in the way; parked ideas of small weight |
+| Check-in on key results | weekly or every two weeks | Current values from their sources, confidence |
 | Management review | monthly | Parked ideas of larger weight; projects and milestones |
 | Period review | each quarter | What was reached, what continues, what stops; next objectives |
 | Half-year and annual review | twice and once a year | Direction, strategy, the roadmap |
@@ -245,8 +246,9 @@ purpose, cadence and usual participants:
 
 With agents, the preparation for each of these is done before it starts:
 values fetched, open items listed, parked ideas due for assessment collected.
-A standing activity of this kind is a routine in the specification's sense
-(§23.9) when an agent starts it.
+Where an agent is set up to do this preparation on a schedule, that
+arrangement is a routine in the specification's sense (§23.9); the meeting
+itself is not.
 
 ## 11. Questions to check a set-up against
 
@@ -258,8 +260,8 @@ A standing activity of this kind is a routine in the specification's sense
    asking?
 5. Does every app list its features, its version and its readiness?
 6. Do the objectives cover creating, communicating and customer success?
-7. Is there an idea raised during the work that was neither activated, dated
-   for later nor closed?
+7. Is there an idea raised during the work that was neither taken into work,
+   passed on, dated for later nor closed?
 
 ## 12. Not specified here
 

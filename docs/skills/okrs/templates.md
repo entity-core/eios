@@ -1,6 +1,6 @@
 # Record templates
 
-Blank formats for the records of the skill. Draft.
+Blank formats for the records of the skill. Draft. The status lists below are progress states of each record. The six working states of a written item (draft, backlog, in progress, final checks, approved, locked) are in Relational Documentation in Practice, section 8.
 
 ## Objective
 
@@ -72,7 +72,17 @@ Blank formats for the records of the skill. Draft.
 
 - **Definition:** what it lets someone do, and how success is seen (a written requirements document where one is kept)
 - **Milestone:** (linked)
+- **Belongs to:** app or service
+- **Working state:** draft / backlog / in progress / final checks / approved / locked
+- **Complete for:** texts / data / components / the function behind it (each yes or no)
 - **Tasks, iterations:** (linked)
+
+## App or service
+
+- **Name:**
+- **Features:** (linked); their count is the version
+- **Build stage:** design / first build / first complete version / working version / demo copy / release candidate / limited release / production
+- **Readiness:** from the behaviour of users, reported beside the build stage
 
 ## Iteration
 
@@ -93,9 +103,10 @@ Blank formats for the records of the skill. Draft.
 ## Parked idea
 
 - **What:**
-- **Emerged from:** (iteration)
+- **Emerged from:** (iteration, task, meeting or customer contact)
 - **Kind:** idea / defect / customer insight / possible project
-- **Status:** new / unclear / assessed / taken into work / dated for later / dropped
+- **Status:** new / unclear / taken into work / passed on / dated for later / closed
+- **Passed to:** who is responsible for the key results it would serve
 - **Assess at:** which meeting or review
 - **Assess by:** date
 - **Bundled under / peers:** (linked)

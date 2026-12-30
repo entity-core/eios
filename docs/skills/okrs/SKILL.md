@@ -19,7 +19,7 @@ Draft, not adopted; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). W
 
 Purpose, vision, mission, strategy → roadmap → **objective** → **key result** → **initiative or project** (the size of a project or milestone, never the size of a key result) → **app or service** → **feature** → **task** → **iteration** → **result**.
 
-- A **parked idea** (one that came up in an iteration) is kept for assessment, not built at once (see "Assessing a parked idea").
+- A **parked idea** (one that came up during any work) is kept for assessment, not built at once (see "Assessing a parked idea").
 - Processes and their measures stay as the specification has them (§8.3).
 - A **milestone** is a time-boxed target of ambition: how many features, in which apps, to which version and readiness, by when. It scopes the work; it is not the measure.
 - Projects follow from objectives, not the other way.
@@ -62,17 +62,17 @@ Progress of a key result = (current − start) ÷ (target − start), kept betwe
 
 ## Rhythm
 
-- **Check-in** (weekly or by the natural cycle): current values from their sources, confidence, what is in the way. Prepared by agents.
+- **Check-in** (weekly or every two weeks): current values from their sources, confidence, what is in the way. Prepared by agents.
 - **Review** at the end of the period: what was reached, what continues, what stops. A key result with nobody to lead it waits; one that depends on another follows it.
 - **Retrospective**, kept separate: how the process itself worked.
 - Before each of these, prepare: values fetched from their sources, open items listed, parked ideas due for assessment collected.
 
 ## Assessing a parked idea
 
-Record it where it arises, with what it came from. Then, at the meeting or review that fits its weight:
+Record it where it arises, with what it came from. Then, at the regular meeting that fits its weight (small ones at the weekly team call, larger ones at the monthly management review):
 
 1. Clear enough to assess? If not, back to whoever raised it, with the question.
-2. Contributes to a current key result? Activate it: a task in an existing project or milestone, or a new one. Keep the link to the idea.
+2. Contributes to a current key result? Take it into work: a task in an existing project or milestone, or a new one. The idea and the new work stay linked.
 3. Not to a current key result, but it matters? Pass it to whoever is responsible for the key results it would serve, with a date to assess by.
 4. Not now, perhaps later? Give it a date to be looked at again, usually before the next objectives are set.
 5. Not relevant or out of date? Close it with that status; it stays in the record.
