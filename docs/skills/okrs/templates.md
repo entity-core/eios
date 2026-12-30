@@ -62,6 +62,12 @@ Blank formats for the records of the skill. Draft.
 - **Features:** (linked)
 - **Progress:** from its tasks
 
+**Scope:** what will exist or improve, and how that is seen.
+
+**Work plan:** the tasks, written so that others can join, pause or take over.
+
+**Delivery:** tasks done, progress updates, ideas parked along the way.
+
 ## Feature
 
 - **Definition:** what it lets someone do, and how success is seen (a written requirements document where one is kept)
@@ -88,5 +94,9 @@ Blank formats for the records of the skill. Draft.
 
 - **What:**
 - **Emerged from:** (iteration)
-- **Status:** new / assessed / taken into work / dropped
-- **Assess next at / by whom:**
+- **Kind:** idea / defect / customer insight / possible project
+- **Status:** new / unclear / assessed / taken into work / dated for later / dropped
+- **Assess at:** which meeting or review
+- **Assess by:** date
+- **Bundled under / peers:** (linked)
+- **Became:** the task, project or milestone it was activated as

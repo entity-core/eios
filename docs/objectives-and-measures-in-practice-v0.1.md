@@ -1,6 +1,6 @@
-# Objectives and Measures in Practice v0.1
+# Objectives and Measures in Practice v0.2
 
-`Status: draft v0.1 (2026-12-23) for maintainer review; not adopted`
+`Status: draft v0.2 (2026-12-30; v0.1 2026-12-23) for maintainer review; not adopted. The file name keeps v0.1 so that existing links hold.`
 `Concept by Valto Loikkanen, December 2026`
 `Follows: specification v1.6` `Relates to: spec §8.5, §8.6, §21.5, §22, §23.8` `License: CC BY 4.0`
 
@@ -15,7 +15,9 @@ recognized OKRs view (§22). The parts on customers assume an entity that offers
 apps or services to people who can choose to use, pay for and share them.
 
 Two skills carry the working method: [Objectives and key results](skills/okrs/SKILL.md)
-and [Measuring value from behaviour](skills/measuring-value/SKILL.md).
+and [Measuring value from behaviour](skills/measuring-value/SKILL.md). The lower part of the chain, how
+features and the work on them are kept as connected items, is in
+[Relational Documentation in Practice](relational-documentation-in-practice-v0.1.md).
 
 ## 1. Where this comes from
 
@@ -69,10 +71,13 @@ Processes and their measures stay as the specification has them.
 - An **iteration** records what was made, what feedback is asked and who is
   next.
 - A **parked idea** is one that came up during the work. It is kept for
-  assessment, not built at once.
+  assessment, not built at once (section 9).
 - A **milestone** is a time-boxed target of ambition: how many features, in
   which apps, to which version and readiness, by when. It scopes the work. It
-  is not the measure.
+  is not the measure. A milestone or project is worked in three phases, each
+  written down: **scope** (what will exist or improve, and how that is seen),
+  **work plan** (the tasks, so that others can join, pause or take over), and
+  **delivery**.
 
 Projects follow from objectives, not the other way. New objectives are set for
 what is new or changing. Work that already flows well gets no objective of its
@@ -86,7 +91,9 @@ accurately (**to whom**), to make its customers successful (**why**).
 
 Making customers successful is the measure of all the effort, and the reason the entity
 earns its right to exist, together with everyone who makes it work, agents
-included. When objectives are set, no strand is left out. In the earlier use
+included. When objectives are set, no strand is left out. The communicating
+strand is kept as records like the others: each piece of communication names
+the step it is meant to move (section 5) and the outcome expected of it. In the earlier use
 the objectives were written by one part of the organization and reflected that
 part too much.
 
@@ -169,6 +176,11 @@ Version plus readiness is the roadmap measure. **Ending or repackaging an app**
 is a normal outcome of a review when high readiness is not worth pursuing
 against other opportunities. The owners decide it.
 
+Readiness is not the build stage. The stage of an app (design, first build,
+working version, release candidate, production) says what its makers promise;
+readiness says what the behaviour of its users shows. The two are reported
+side by side ([Relational Documentation in Practice](relational-documentation-in-practice-v0.1.md), section 9).
+
 ## 7. Who decides, who judges
 
 Who decides objectives, key results, targets and the measures that count is
@@ -192,7 +204,51 @@ words. For example (a longer table is in the measuring skill):
 | maturity | readiness |
 | funnel | the steps: heard of it, tried it, uses it, pays for it |
 
-## 9. Questions to check a set-up against
+## 9. Parked ideas: the assessment flow
+
+Ideas, defects, customer insight and possible new projects come up while other
+work is going on. Acting on them at once pulls the work away from what was
+assessed, prioritized and planned toward the current key results. Losing them
+is worse. So each is recorded where it arises and assessed separately:
+
+1. **Is it clear enough to assess?** If not, it goes back to whoever raised it
+   with a question.
+2. **Does it contribute to a current key result?** If so, it is activated: it
+   becomes a task in an existing project or milestone, or starts a new one, and
+   keeps its link to where it came from.
+3. **If not, but it matters:** it is passed to whoever is responsible for the
+   key results it would serve, with a date by which to assess it.
+4. **If not now, but perhaps later:** it gets a date to be looked at again,
+   usually before the next period's objectives are set.
+5. **If not relevant or out of date:** it is closed with that status and stays
+   in the record.
+
+Ideas that belong together are bundled as a main item with sub-items; ideas
+that should be read together are linked as peers (spec §8.6). Each idea names
+where it is to be assessed: the regular meeting or review of section 10 that
+fits its weight.
+
+## 10. Rhythm
+
+A small set of recurring activities carries the practice, each with a stated
+purpose, cadence and usual participants:
+
+| Activity | Cadence | What it is for |
+| --- | --- | --- |
+| Progress update | as work is done | Sharing an iteration and asking for feedback |
+| Open call | weekly | What moved, what is in the way; parked ideas of small weight |
+| Check-in on key results | every one or two weeks | Current values from their sources, confidence |
+| Management review | monthly | Parked ideas of larger weight; projects and milestones |
+| Period review | each quarter | What was reached, what continues, what stops; next objectives |
+| Half-year and annual review | twice and once a year | Direction, strategy, the roadmap |
+| Retrospective | after a period or milestone | How the process itself worked |
+
+With agents, the preparation for each of these is done before it starts:
+values fetched, open items listed, parked ideas due for assessment collected.
+A standing activity of this kind is a routine in the specification's sense
+(§23.9) when an agent starts it.
+
+## 11. Questions to check a set-up against
 
 1. Can every key result name its source, and is that source someone other than
    the one whose work it measures?
@@ -202,8 +258,10 @@ words. For example (a longer table is in the measuring skill):
    asking?
 5. Does every app list its features, its version and its readiness?
 6. Do the objectives cover creating, communicating and customer success?
+7. Is there an idea raised during the work that was neither activated, dated
+   for later nor closed?
 
-## 10. Not specified here
+## 12. Not specified here
 
 How readiness levels are calculated from the steps; the order of the second and
 third reasons for sharing; how sharing by word of
