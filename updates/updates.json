@@ -6,6 +6,23 @@
  "follow_prompt": "Once a day, read the RSS feed at https://entitycore.org/updates/feed.xml and the latest commits of https://github.com/entity-core/eios. Summarize anything new since your last check in a few lines, and assess what, if anything, applies to my own organization's setup and what we would have to change to use it. If nothing is new, say so in one line.",
  "entries": [
   {
+   "date": "2026-12-30",
+   "kind": "learning",
+   "title": "Relational documentation in practice; objectives practice v0.2",
+   "summary": "From a product team that kept its working knowledge as connected items for several years: the smallest unit that business, design and development can judge together; completeness stated facet by facet; one master with derived copies; recording as part of the work; working states; build stages kept apart from readiness. The objectives practice gains the assessment flow for ideas that come up during work, and the rhythm of recurring reviews. Drafts for review, not adopted.",
+   "applies_to": "Entities that build products or services, and any entity keeping its work as linked records",
+   "links": [
+    {
+     "label": "Relational Documentation in Practice",
+     "url": "https://github.com/entity-core/eios/blob/main/docs/relational-documentation-in-practice-v0.1.md"
+    },
+    {
+     "label": "Objectives and Measures in Practice",
+     "url": "https://github.com/entity-core/eios/blob/main/docs/objectives-and-measures-in-practice-v0.1.md"
+    }
+   ]
+  },
+  {
    "date": "2026-12-23",
    "kind": "update",
    "title": "Specification v1.7: a decision covers its documented steps",
