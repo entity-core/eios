@@ -8,6 +8,19 @@
   {
    "date": "2026-12-23",
    "kind": "update",
+   "title": "Specification v1.7: a decision covers its documented steps",
+   "summary": "Decision rules may weigh a matter by its size, how hard it is to undo, whether it is seen outside and whether a customer is involved. A decision covers the steps plainly part of it and the steps already documented for carrying it out: they are done and reported, not decided again. It adds no authority: grants, standing rules, guarded actions and the rule against self-approval apply as before, and steps an agent documented for itself are not covered until confirmed.",
+   "applies_to": "Entities where agents carry out decided work",
+   "links": [
+    {
+     "label": "Specification",
+     "url": "https://github.com/entity-core/eios/blob/main/spec/eios-1.0-master-documentation.md"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "update",
    "title": "Specification v1.6: key results and measured values",
    "summary": "A key result states what is measured, its start, target and period, and the named origin of its values. Each measured value is recorded with the time it covers and its origin, and is corrected by a new value, never overwritten; an absent value is not shown as zero. Customer value should be measured by what people do.",
    "applies_to": "Entities that set objectives or keep measures",
