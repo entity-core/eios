@@ -2,7 +2,7 @@
 
 `Status: draft v0.1 (2026-12-30) for maintainer review; not adopted`
 `Concept by Valto Loikkanen, December 2026`
-`Follows: specification v1.6` `Relates to: spec Principle 30, §8.6, §17.1, §20.2, §27, §30` `License: CC BY 4.0`
+`Follows: specification v1.7` `Relates to: spec Principle 30, §8.6, §17.1, §20.2, §27, §30` `License: CC BY 4.0`
 
 **Relational documentation means that what an entity knows about its work is
 kept as connected items, not as separate documents.** Opening any one item shows everything linked to it: pull one string and all

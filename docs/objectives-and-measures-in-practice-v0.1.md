@@ -2,7 +2,7 @@
 
 `Status: draft v0.2 (2026-12-30; v0.1 2026-12-23) for maintainer review; not adopted. The file name keeps v0.1 so that existing links hold.`
 `Concept by Valto Loikkanen, December 2026`
-`Follows: specification v1.6` `Relates to: spec §8.5, §8.6, §21.5, §22, §23.8, §23.9, §26` `License: CC BY 4.0`
+`Follows: specification v1.7` `Relates to: spec §8.5, §8.6, §21.5, §22, §23.8, §23.9, §26` `License: CC BY 4.0`
 
 **Objectives say where the entity wants to be. Measures say, from what people
 actually do, whether it is getting there.** This document describes how an
